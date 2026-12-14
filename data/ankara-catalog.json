@@ -1,0 +1,1675 @@
+{
+  "source": {
+    "stations": "Open Charge Map açık veri dışa aktarımı",
+    "revision": "8e3bedca48ca94807d96b2f5e7ee02cffe63ae54",
+    "date": "2026-12-14"
+  },
+  "catalog": [
+    {
+      "point": {
+        "id": "ocm-107954",
+        "name": "EŞARJ - Aytemiz Yenimahalle",
+        "lat": 39.9702676906739,
+        "lon": 32.7705894216109,
+        "power_kw": 45,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-114416",
+        "name": "5Şarj - Petrol Ofisi",
+        "lat": 39.905695,
+        "lon": 32.703788,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-129621",
+        "name": "SHARZ - Tuz Gölü Tesisleri",
+        "lat": 39.0749883319005,
+        "lon": 33.4119646999114,
+        "power_kw": 22,
+        "district": "Şeker",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": false,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-148542",
+        "name": "EŞARJ - Armada AVM DC",
+        "lat": 39.91244307620292,
+        "lon": 32.80927976858686,
+        "power_kw": 45,
+        "district": "Yenimahalle",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-161173",
+        "name": "İncek Blv.",
+        "lat": 39.82936605056844,
+        "lon": 32.74369827449527,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165140",
+        "name": "Eşarj - Bilkent Center, Ankara",
+        "lat": 39.883251,
+        "lon": 32.757549,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165141",
+        "name": "Eşarj - Panora AVM, Ankara",
+        "lat": 39.847862,
+        "lon": 32.832092,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165142",
+        "name": "Eşarj - Kentpark AVM, Ankara",
+        "lat": 39.909901,
+        "lon": 32.775925,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165143",
+        "name": "Eşarj - Borusan Oto, Balgat",
+        "lat": 39.894829,
+        "lon": 32.813747,
+        "power_kw": 45,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165144",
+        "name": "Eşarj - Base Life Club, Ankara",
+        "lat": 39.877495,
+        "lon": 32.705788,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165145",
+        "name": "Eşarj - Başkent Kule, Ankara",
+        "lat": 39.909199,
+        "lon": 32.813515,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165146",
+        "name": "Eşarj - Taurus AVM, Ankara",
+        "lat": 39.888393,
+        "lon": 32.812054,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165147",
+        "name": "Eşarj - Başkent Kule, Ankara",
+        "lat": 39.909225,
+        "lon": 32.813824,
+        "power_kw": 45,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165148",
+        "name": "Eşarj - Başkent, Tok Sokak, Ankara",
+        "lat": 39.92775,
+        "lon": 32.848755,
+        "power_kw": 45,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165149",
+        "name": "Eşarj - ANKAmall AVM, Ankara",
+        "lat": 39.952286,
+        "lon": 32.830296,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165150",
+        "name": "Eşarj - Borusan Oto, Esenboğa",
+        "lat": 40.08791,
+        "lon": 32.974186,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165151",
+        "name": "Eşarj - Aytemiz, Yenimahalle",
+        "lat": 39.97113,
+        "lon": 32.771179,
+        "power_kw": 45,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165152",
+        "name": "Eşarj - Ağaçlı Oto, Etimesgut",
+        "lat": 39.899849,
+        "lon": 32.683575,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165153",
+        "name": "Eşarj - Next Level AVM, Ankara",
+        "lat": 39.911362,
+        "lon": 32.811718,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165154",
+        "name": "Eşarj - Borusan Oto (JLR), Esenboğa",
+        "lat": 40.088306,
+        "lon": 32.974651,
+        "power_kw": 45,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165155",
+        "name": "Eşarj - Ağaçlı Oto, Etimesgut",
+        "lat": 39.900032,
+        "lon": 32.683666,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165156",
+        "name": "Eşarj - Ağaçlı Oto, Etimesgut",
+        "lat": 39.900158,
+        "lon": 32.683587,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165157",
+        "name": "Eşarj - Ağaçlı Oto, Etimesgut",
+        "lat": 39.900275,
+        "lon": 32.683428,
+        "power_kw": 24,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165158",
+        "name": "Eşarj - Cepa AVM, Çankaya",
+        "lat": 39.910542,
+        "lon": 32.7787,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165159",
+        "name": "Eşarj - Cepa Ofis, Çankaya",
+        "lat": 39.912705,
+        "lon": 32.778037,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165160",
+        "name": "Eşarj - Aselsan, Yenimahalle, Ankara",
+        "lat": 39.964569,
+        "lon": 32.764831,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165161",
+        "name": "Eşarj - Aselsan, Yenimahalle, Ankara",
+        "lat": 39.964434,
+        "lon": 32.764823,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165162",
+        "name": "Eşarj - Armada AVM, Ankara",
+        "lat": 39.913028,
+        "lon": 32.808847,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165163",
+        "name": "Eşarj - Armada AVM, Ankara",
+        "lat": 39.912408,
+        "lon": 32.809003,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165164",
+        "name": "Eşarj - Armada AVM, Ankara",
+        "lat": 39.912127,
+        "lon": 32.810264,
+        "power_kw": 45,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-165165",
+        "name": "Eşarj - Aselsan, Gölbaşı, Ankara",
+        "lat": 39.719757,
+        "lon": 32.815927,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-169862",
+        "name": "ZES - Maidan AVM DC",
+        "lat": 39.90930122797826,
+        "lon": 32.764428928578354,
+        "power_kw": 60,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-174878",
+        "name": "SHARZ - Kartaltepe Avm",
+        "lat": 39.58173777925023,
+        "lon": 32.15809708850793,
+        "power_kw": 22,
+        "district": "Polatlı",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-188249",
+        "name": "Armada Grannos Thermal Hotel [ZES AC]",
+        "lat": 39.4183058939191,
+        "lon": 32.49723314238367,
+        "power_kw": 22,
+        "district": "Haymana",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-191764",
+        "name": "EŞARJ - Shell Bilkent",
+        "lat": 39.88520571003815,
+        "lon": 32.76378409355209,
+        "power_kw": 45,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-193519",
+        "name": "EŞARJ - Taymek Ankara",
+        "lat": 39.85496990703018,
+        "lon": 32.607005254752494,
+        "power_kw": 360,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-235492",
+        "name": "CV CHARGING VEHICLES - CAPITAL CENTER ODC AVM",
+        "lat": 39.891275,
+        "lon": 32.807401,
+        "power_kw": 22,
+        "district": "ANKARA",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-259571",
+        "name": "Ankamall Tesla supercharger",
+        "lat": 39.950062622598494,
+        "lon": 32.83318545162933,
+        "power_kw": 250,
+        "district": "Yenimahalle",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-259822",
+        "name": "EŞARJ - Koluman, Gölbaşı",
+        "lat": 39.742315,
+        "lon": 32.804253,
+        "power_kw": 120,
+        "district": "Gölbaşı",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-260224",
+        "name": "POWERŞARJ - Gölbaşı Manas Enerji",
+        "lat": 39.799788585823535,
+        "lon": 32.80229021134342,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-267138",
+        "name": "OTOJET - Kars Petrol",
+        "lat": 39.958599515980694,
+        "lon": 32.687680377331475,
+        "power_kw": 150,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-273653",
+        "name": "Oncharge - Bilkent Center AVM",
+        "lat": 39.8829245626722,
+        "lon": 32.75785352815993,
+        "power_kw": 180,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-274560",
+        "name": "OnCharge - Nev 201",
+        "lat": 39.889117,
+        "lon": 32.813922,
+        "power_kw": 60,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-274602",
+        "name": "Tora Şarj - Aseva",
+        "lat": 39.98302248956659,
+        "lon": 32.662801595504874,
+        "power_kw": 11,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-274640",
+        "name": "Tora Şarj - Omsed Ekmek",
+        "lat": 39.96001716934407,
+        "lon": 32.83535557176867,
+        "power_kw": 22,
+        "district": " ANKARA",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-279921",
+        "name": "Trugo Shell Yapracık",
+        "lat": 39.85122406881018,
+        "lon": 32.60165740777586,
+        "power_kw": 180,
+        "district": "ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-288952",
+        "name": "Powerşarj - SsangYong Şahsuvaroğlu Tesisleri",
+        "lat": 39.89557171348323,
+        "lon": 32.81303471,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-295755",
+        "name": "Kocalar Çeltikçi Dinlenme Tesisi İstanbul Yönü",
+        "lat": 40.24185645021191,
+        "lon": 32.5038625645758,
+        "power_kw": 180,
+        "district": "Kızılcahamam",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-301616",
+        "name": "Watt - Dinamik Akaryakıt Güney",
+        "lat": 39.677025816680754,
+        "lon": 32.74288541484202,
+        "power_kw": 120,
+        "district": "Gölbaşı",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-301617",
+        "name": "E-Power - Tuzgölü Batı",
+        "lat": 39.26621412561485,
+        "lon": 33.09659754547408,
+        "power_kw": 150,
+        "district": "Balâ",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-301618",
+        "name": "E-Power - Tuzgölü Doğu",
+        "lat": 39.266851410037276,
+        "lon": 33.09797264454312,
+        "power_kw": 150,
+        "district": "Balâ",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-303563",
+        "name": "OtoPriz ATO, Çankaya - DC",
+        "lat": 39.910345,
+        "lon": 32.801189,
+        "power_kw": 120,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-303564",
+        "name": "OtoPriz Via Green, Çankaya - AC - 2",
+        "lat": 39.908948,
+        "lon": 32.743472,
+        "power_kw": 22,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-303565",
+        "name": "OtoPriz Via Green, Çankaya - AC - 1",
+        "lat": 39.908938,
+        "lon": 32.743472,
+        "power_kw": 22,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-303566",
+        "name": "OtoPriz Tepe Prime, Çankaya - AC",
+        "lat": 39.909096,
+        "lon": 32.755106,
+        "power_kw": 22,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-303567",
+        "name": "OtoPriz Via Green, Çankaya - DC",
+        "lat": 39.908928,
+        "lon": 32.743472,
+        "power_kw": 120,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-303568",
+        "name": "OtoPriz Kule Evo 2",
+        "lat": 39.874078,
+        "lon": 32.649612,
+        "power_kw": 120,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-303569",
+        "name": "OtoPriz Kule Evo, Çankaya - DC",
+        "lat": 39.874178,
+        "lon": 32.649612,
+        "power_kw": 120,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-305464",
+        "name": "OtoPriz Çıtır Simit, Yenimahalle - DC",
+        "lat": 39.79674728527778,
+        "lon": 32.53317913225686,
+        "power_kw": 120,
+        "district": "Yenimahalle",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-306281",
+        "name": "OtoPriz Dağtekin, Etimesgut - DC",
+        "lat": 39.834217,
+        "lon": 32.584161,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-308279",
+        "name": "OtoPriz - Koparan Kardeşler, Sincan - DC",
+        "lat": 40.014383,
+        "lon": 32.52037,
+        "power_kw": 120,
+        "district": "Sincan",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461805",
+        "name": "Officium Beytepe",
+        "lat": 39.86657543886733,
+        "lon": 32.70983468360416,
+        "power_kw": 200,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461871",
+        "name": "EŞarj - Atalay Petrol",
+        "lat": 39.573236255850475,
+        "lon": 32.10213948489718,
+        "power_kw": 90,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461872",
+        "name": "Lumicle Polatlı",
+        "lat": 39.57204767040872,
+        "lon": 32.11394507035425,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461873",
+        "name": "Eşarj - Yılmaz Usta Konya Tandır",
+        "lat": 39.57336817583666,
+        "lon": 32.12212834430943,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461874",
+        "name": "ZES - Polatlı Mc Donald's",
+        "lat": 39.57326527549179,
+        "lon": 32.122531556070385,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461875",
+        "name": "Otojet - Beştepe Gross Market",
+        "lat": 39.57584194816059,
+        "lon": 32.14362305823454,
+        "power_kw": 90,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461876",
+        "name": "ZES - Kartaltepe AVM",
+        "lat": 39.58148563238527,
+        "lon": 32.15780509404931,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461877",
+        "name": "ŞARJTAK - Türkiye Petrolleri Polatlı",
+        "lat": 39.65629216249772,
+        "lon": 32.21784892519793,
+        "power_kw": 60,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461878",
+        "name": "EŞarj - Ankara Çelik Kapı",
+        "lat": 39.700420021654196,
+        "lon": 32.2688856818944,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461879",
+        "name": "Trugo - Shell Temelli",
+        "lat": 39.72186114926612,
+        "lon": 32.33935460437067,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461880",
+        "name": "EPSIS - Aslanlar Petrol",
+        "lat": 39.77945985757887,
+        "lon": 32.50509552319363,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461881",
+        "name": "Ekoşarj - MT Enerji",
+        "lat": 39.80492454339844,
+        "lon": 32.54818817639671,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461882",
+        "name": "e-POwer - Petrol Ofisi",
+        "lat": 39.838553727898955,
+        "lon": 32.58731780933647,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461883",
+        "name": "AstorŞarj - Taymek",
+        "lat": 39.85466257101342,
+        "lon": 32.60625964299197,
+        "power_kw": 300,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461884",
+        "name": "WAT Mobilite",
+        "lat": 39.860205782269304,
+        "lon": 32.63306875706985,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461885",
+        "name": "Otopriz - Akıncı 1 Kule Çankaya",
+        "lat": 39.86001881126262,
+        "lon": 32.63656259445747,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461886",
+        "name": "Q Charge - Akıncı Kule",
+        "lat": 39.860054119113414,
+        "lon": 32.636640092268635,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461887",
+        "name": "ZES - Çankaya Detailing Dükkanı",
+        "lat": 39.860289700695944,
+        "lon": 32.63649880200194,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461888",
+        "name": "EPSIS - ANKA CADDE",
+        "lat": 39.8612356586691,
+        "lon": 32.63757180975642,
+        "power_kw": 30,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461889",
+        "name": "ZES - Liberica Cafe",
+        "lat": 39.85742624370323,
+        "lon": 32.63594683904353,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461890",
+        "name": "Acropol - Yaşamkule",
+        "lat": 39.848311750898944,
+        "lon": 32.63730331946476,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461891",
+        "name": "Önizşarj - BESA NOVA PLAZA",
+        "lat": 39.861997445052964,
+        "lon": 32.64304577506425,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461893",
+        "name": "ZES - BESA NOVA PLAZA",
+        "lat": 39.86187554288665,
+        "lon": 32.64312143230245,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461894",
+        "name": "ZES - Besa Karina",
+        "lat": 39.85598810849868,
+        "lon": 32.64558110126143,
+        "power_kw": 60,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461895",
+        "name": "AstorŞarj - Yaşamkent",
+        "lat": 39.857607292350764,
+        "lon": 32.64550410870936,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461896",
+        "name": "Acropol - Sierra Yaşamkent Sitesi",
+        "lat": 39.854078802304684,
+        "lon": 32.648429371634506,
+        "power_kw": 90,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461897",
+        "name": "EPSIS - 344 Mehmet Usta",
+        "lat": 39.853667635996146,
+        "lon": 32.64832270953775,
+        "power_kw": 80,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461898",
+        "name": "Acropol - Gündoğdu Lezzet Sarayı",
+        "lat": 39.83809201295381,
+        "lon": 32.64707247291676,
+        "power_kw": 80,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461899",
+        "name": "ZES - Elya Center AVM",
+        "lat": 39.87540308459495,
+        "lon": 32.65144805350167,
+        "power_kw": 400,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461900",
+        "name": "AstorŞarj - Elya Center AVM",
+        "lat": 39.875122110562586,
+        "lon": 32.65162764657066,
+        "power_kw": 300,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461902",
+        "name": "Önizşarj - Elmar Tower",
+        "lat": 39.8768736189447,
+        "lon": 32.65282655564852,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461903",
+        "name": "ZES - Elmar Tower",
+        "lat": 39.87700635647195,
+        "lon": 32.65306562138642,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461904",
+        "name": "5Şarj - Borusan Oto Çayyolu",
+        "lat": 39.87881853276909,
+        "lon": 32.655868392509774,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461905",
+        "name": "Önizşarj - Azel Urhan Kule",
+        "lat": 39.8766679536738,
+        "lon": 32.655795942772556,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461907",
+        "name": "ERC Sistem - Çağdaş Market Dumlupınar",
+        "lat": 39.88676837437154,
+        "lon": 32.6653928959264,
+        "power_kw": 100,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461908",
+        "name": "ZES - Türkiye Petrolleri Etimesgut",
+        "lat": 39.8924953802954,
+        "lon": 32.674498972242645,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461909",
+        "name": "CheckPoint - High Life Office",
+        "lat": 39.89378025515802,
+        "lon": 32.67523173817881,
+        "power_kw": 60,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461910",
+        "name": "EŞarj - Otosay Otomotiv",
+        "lat": 39.89387515812632,
+        "lon": 32.67636712845638,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461911",
+        "name": "Eşarj - Mengerler Ankara",
+        "lat": 39.894066147795115,
+        "lon": 32.676707113232965,
+        "power_kw": 50,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461912",
+        "name": "Interdata - Ekrem Usta Restoran",
+        "lat": 39.895782618168965,
+        "lon": 32.67946845114818,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461913",
+        "name": "Eşarj - Ankara Oto Etimesgut",
+        "lat": 39.89721454227595,
+        "lon": 32.68050762310372,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461914",
+        "name": "Eşarj - Baykoçlar Otomotiv",
+        "lat": 39.89796968821773,
+        "lon": 32.68310448036118,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461915",
+        "name": "Eşarj - Otomol Etimesgut",
+        "lat": 39.8984776034352,
+        "lon": 32.68383245801374,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461917",
+        "name": "AstorŞarj - Ağaçlı BMW Servisi",
+        "lat": 39.900276745037246,
+        "lon": 32.68384695699933,
+        "power_kw": 160,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461918",
+        "name": "Otojet - Mehmetçik Vakfı Etimesgut",
+        "lat": 39.9004040815137,
+        "lon": 32.686881046306326,
+        "power_kw": 80,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461919",
+        "name": "Trugo - Gordion AVM",
+        "lat": 39.901189445703665,
+        "lon": 32.69125344244708,
+        "power_kw": 60,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461920",
+        "name": "AstorŞarj - Şa-ra",
+        "lat": 39.89929553996373,
+        "lon": 32.693014368444324,
+        "power_kw": 160,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461921",
+        "name": "e-POwer - Petrol Ofisi Ümitköy",
+        "lat": 39.90549631950111,
+        "lon": 32.70354858850021,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461922",
+        "name": "Neva Şarj - İstanbul Sosyete Pazarı",
+        "lat": 39.90582890106856,
+        "lon": 32.701742077722656,
+        "power_kw": 240,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461923",
+        "name": "Oncharge - Tübitak Bilgem Yerleşkesi",
+        "lat": 39.89879633294771,
+        "lon": 32.700363267192415,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461925",
+        "name": "Eşarj - CarrefourSA Ümitköy",
+        "lat": 39.89543003688365,
+        "lon": 32.70192186294821,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461926",
+        "name": "Trugo - Shell Ümitköy",
+        "lat": 39.89463673507231,
+        "lon": 32.70266617307641,
+        "power_kw": 180,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-461927",
+        "name": "Önizşarj - Galeria AVM Ankara",
+        "lat": 39.89531074542907,
+        "lon": 32.70393804948799,
+        "power_kw": 120,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-462538",
+        "name": "ODTU Teknokent Gumus Bloklar",
+        "lat": 39.89904689957211,
+        "lon": 32.775858678537816,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-462539",
+        "name": "ODTU Teknokent Gumus Bloklar",
+        "lat": 39.90005472241458,
+        "lon": 32.77459503250134,
+        "power_kw": 22,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-472135",
+        "name": "E90 Karayolu Blv.",
+        "lat": 38.91696901090154,
+        "lon": 33.5615031045005,
+        "power_kw": 180,
+        "district": "Şereflikoçhisar",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-473010",
+        "name": "Tunalı Hilmi Caddesi",
+        "lat": 39.90617889548402,
+        "lon": 32.8608887154889,
+        "power_kw": 0,
+        "district": "Çankaya",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": true
+    },
+    {
+      "point": {
+        "id": "ocm-83989",
+        "name": "Borusan Otomotiv, Balgat",
+        "lat": 39.89539842893558,
+        "lon": 32.81410276402573,
+        "power_kw": 45,
+        "district": "Ankara",
+        "provider": "Open Charge Map Contributors",
+        "license": "CC BY-SA 4.0"
+      },
+      "operational": true,
+      "public": false
+    }
+  ]
+}

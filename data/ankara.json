@@ -1,0 +1,5811 @@
+{
+  "source": {
+    "stations": "Open Charge Map açık veri dışa aktarımı",
+    "revision": "8e3bedca48ca94807d96b2f5e7ee02cffe63ae54",
+    "date": "2026-12-14",
+    "roads": "OSRM / OpenStreetMap",
+    "osrm_url": "https://router.project-osrm.org"
+  },
+  "points": [
+    {
+      "id": "kizilay",
+      "name": "Kızılay",
+      "lat": 39.92075,
+      "lon": 32.85411,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "esenboga",
+      "name": "Esenboğa Havalimanı",
+      "lat": 40.11412,
+      "lon": 32.99424,
+      "power_kw": 0,
+      "district": "Akyurt",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "eryaman",
+      "name": "Eryaman 5. Etap",
+      "lat": 39.96922,
+      "lon": 32.62961,
+      "power_kw": 0,
+      "district": "Etimesgut",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "umitkoy",
+      "name": "Ümitköy Metro",
+      "lat": 39.89896,
+      "lon": 32.70421,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "golbasi",
+      "name": "Gölbaşı Sahil",
+      "lat": 39.79216,
+      "lon": 32.80816,
+      "power_kw": 0,
+      "district": "Gölbaşı",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "ulus",
+      "name": "Ulus Meydanı",
+      "lat": 39.94248,
+      "lon": 32.85407,
+      "power_kw": 0,
+      "district": "Altındağ",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "kecioren",
+      "name": "Keçiören Belediyesi",
+      "lat": 39.97607,
+      "lon": 32.86429,
+      "power_kw": 0,
+      "district": "Keçiören",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "sincan",
+      "name": "Sincan Tren İstasyonu",
+      "lat": 39.96448,
+      "lon": 32.58548,
+      "power_kw": 0,
+      "district": "Sincan",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "odtu",
+      "name": "ODTÜ A1 Kapısı",
+      "lat": 39.90709,
+      "lon": 32.779,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "mamak",
+      "name": "Mamak Belediyesi",
+      "lat": 39.93498,
+      "lon": 32.90855,
+      "power_kw": 0,
+      "district": "Mamak",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "ankara-gar",
+      "name": "Ankara Tren Garı",
+      "lat": 39.9364,
+      "lon": 32.8438,
+      "power_kw": 0,
+      "district": "Altındağ",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "anitkabir",
+      "name": "Anıtkabir",
+      "lat": 39.92556,
+      "lon": 32.83778,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "asti",
+      "name": "AŞTİ Metro",
+      "lat": 39.9181,
+      "lon": 32.8143,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "atakule",
+      "name": "Atakule",
+      "lat": 39.88611,
+      "lon": 32.85611,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "kugulu-park",
+      "name": "Kuğulu Park",
+      "lat": 39.901924,
+      "lon": 32.860166,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "dikimevi",
+      "name": "Dikimevi Metro",
+      "lat": 39.9323,
+      "lon": 32.8775,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "koru",
+      "name": "Koru Metro",
+      "lat": 39.8876,
+      "lon": 32.687,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "batikent",
+      "name": "Batıkent Metro",
+      "lat": 39.9679,
+      "lon": 32.727,
+      "power_kw": 0,
+      "district": "Yenimahalle",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "sehitler",
+      "name": "Şehitler Metro",
+      "lat": 39.99621,
+      "lon": 32.86102,
+      "power_kw": 0,
+      "district": "Keçiören",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "gazi-universitesi",
+      "name": "Gazi Üniversitesi Merkez Kampüs",
+      "lat": 39.93969,
+      "lon": 32.81987,
+      "power_kw": 0,
+      "district": "Yenimahalle",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "beytepe-kampus",
+      "name": "Hacettepe Beytepe Kampüsü",
+      "lat": 39.86843,
+      "lon": 32.73534,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "bilkent-hastane",
+      "name": "Bilkent Şehir Hastanesi",
+      "lat": 39.90074,
+      "lon": 32.75701,
+      "power_kw": 0,
+      "district": "Çankaya",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "kayas",
+      "name": "Kayaş Tren İstasyonu",
+      "lat": 39.91346,
+      "lon": 32.96565,
+      "power_kw": 0,
+      "district": "Mamak",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "pursaklar",
+      "name": "Pursaklar Merkez",
+      "lat": 40.0396,
+      "lon": 32.9014,
+      "power_kw": 0,
+      "district": "Pursaklar",
+      "provider": "",
+      "license": ""
+    },
+    {
+      "id": "ocm-461899",
+      "name": "ZES - Elya Center AVM",
+      "lat": 39.87540308459495,
+      "lon": 32.65144805350167,
+      "power_kw": 400.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165154",
+      "name": "Eşarj - Borusan Oto (JLR), Esenboğa",
+      "lat": 40.088306,
+      "lon": 32.974651,
+      "power_kw": 45.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-259571",
+      "name": "Ankamall Tesla supercharger",
+      "lat": 39.950062622598494,
+      "lon": 32.83318545162933,
+      "power_kw": 250.0,
+      "district": "Yenimahalle",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-260224",
+      "name": "POWERŞARJ - Gölbaşı Manas Enerji",
+      "lat": 39.799788585823535,
+      "lon": 32.80229021134342,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-267138",
+      "name": "OTOJET - Kars Petrol",
+      "lat": 39.958599515980694,
+      "lon": 32.687680377331475,
+      "power_kw": 150.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461881",
+      "name": "Ekoşarj - MT Enerji",
+      "lat": 39.80492454339844,
+      "lon": 32.54818817639671,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-273653",
+      "name": "Oncharge - Bilkent Center AVM",
+      "lat": 39.8829245626722,
+      "lon": 32.75785352815993,
+      "power_kw": 180.0,
+      "district": "Çankaya",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461922",
+      "name": "Neva Şarj - İstanbul Sosyete Pazarı",
+      "lat": 39.90582890106856,
+      "lon": 32.701742077722656,
+      "power_kw": 240.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-279921",
+      "name": "Trugo Shell Yapracık",
+      "lat": 39.85122406881018,
+      "lon": 32.60165740777586,
+      "power_kw": 180.0,
+      "district": "ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-288952",
+      "name": "Powerşarj - SsangYong Şahsuvaroğlu Tesisleri",
+      "lat": 39.89557171348323,
+      "lon": 32.81303471,
+      "power_kw": 180.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-107954",
+      "name": "EŞARJ - Aytemiz Yenimahalle",
+      "lat": 39.9702676906739,
+      "lon": 32.7705894216109,
+      "power_kw": 45.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-161173",
+      "name": "İncek Blv.",
+      "lat": 39.82936605056844,
+      "lon": 32.74369827449527,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461805",
+      "name": "Officium Beytepe",
+      "lat": 39.86657543886733,
+      "lon": 32.70983468360416,
+      "power_kw": 200.0,
+      "district": "Çankaya",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165141",
+      "name": "Eşarj - Panora AVM, Ankara",
+      "lat": 39.847862,
+      "lon": 32.832092,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461898",
+      "name": "Acropol - Gündoğdu Lezzet Sarayı",
+      "lat": 39.83809201295381,
+      "lon": 32.64707247291676,
+      "power_kw": 80.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-303567",
+      "name": "OtoPriz Via Green, Çankaya - DC",
+      "lat": 39.908928,
+      "lon": 32.743472,
+      "power_kw": 120.0,
+      "district": "Çankaya",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-274602",
+      "name": "Tora Şarj - Aseva",
+      "lat": 39.98302248956659,
+      "lon": 32.662801595504874,
+      "power_kw": 11.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461910",
+      "name": "EŞarj - Otosay Otomotiv",
+      "lat": 39.89387515812632,
+      "lon": 32.67636712845638,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-306281",
+      "name": "OtoPriz Dağtekin, Etimesgut - DC",
+      "lat": 39.834217,
+      "lon": 32.584161,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165158",
+      "name": "Eşarj - Cepa AVM, Çankaya",
+      "lat": 39.910542,
+      "lon": 32.7787,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165148",
+      "name": "Eşarj - Başkent, Tok Sokak, Ankara",
+      "lat": 39.92775,
+      "lon": 32.848755,
+      "power_kw": 45.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461885",
+      "name": "Otopriz - Akıncı 1 Kule Çankaya",
+      "lat": 39.86001881126262,
+      "lon": 32.63656259445747,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-303563",
+      "name": "OtoPriz ATO, Çankaya - DC",
+      "lat": 39.910345,
+      "lon": 32.801189,
+      "power_kw": 120.0,
+      "district": "Çankaya",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461890",
+      "name": "Acropol - Yaşamkule",
+      "lat": 39.848311750898944,
+      "lon": 32.63730331946476,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461926",
+      "name": "Trugo - Shell Ümitköy",
+      "lat": 39.89463673507231,
+      "lon": 32.70266617307641,
+      "power_kw": 180.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461907",
+      "name": "ERC Sistem - Çağdaş Market Dumlupınar",
+      "lat": 39.88676837437154,
+      "lon": 32.6653928959264,
+      "power_kw": 100.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461896",
+      "name": "Acropol - Sierra Yaşamkent Sitesi",
+      "lat": 39.854078802304684,
+      "lon": 32.648429371634506,
+      "power_kw": 90.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-169862",
+      "name": "ZES - Maidan AVM DC",
+      "lat": 39.90930122797826,
+      "lon": 32.764428928578354,
+      "power_kw": 60.0,
+      "district": "Çankaya",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461918",
+      "name": "Otojet - Mehmetçik Vakfı Etimesgut",
+      "lat": 39.9004040815137,
+      "lon": 32.686881046306326,
+      "power_kw": 80.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-462538",
+      "name": "ODTU Teknokent Gumus Bloklar",
+      "lat": 39.89904689957211,
+      "lon": 32.775858678537816,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165144",
+      "name": "Eşarj - Base Life Club, Ankara",
+      "lat": 39.877495,
+      "lon": 32.705788,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165147",
+      "name": "Eşarj - Başkent Kule, Ankara",
+      "lat": 39.909225,
+      "lon": 32.813824,
+      "power_kw": 45.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-274640",
+      "name": "Tora Şarj - Omsed Ekmek",
+      "lat": 39.96001716934407,
+      "lon": 32.83535557176867,
+      "power_kw": 22.0,
+      "district": " ANKARA",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165161",
+      "name": "Eşarj - Aselsan, Yenimahalle, Ankara",
+      "lat": 39.964434,
+      "lon": 32.764823,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165146",
+      "name": "Eşarj - Taurus AVM, Ankara",
+      "lat": 39.888393,
+      "lon": 32.812054,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-303566",
+      "name": "OtoPriz Tepe Prime, Çankaya - AC",
+      "lat": 39.909096,
+      "lon": 32.755106,
+      "power_kw": 22.0,
+      "district": "Çankaya",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-193519",
+      "name": "EŞARJ - Taymek Ankara",
+      "lat": 39.85496990703018,
+      "lon": 32.607005254752494,
+      "power_kw": 360.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461891",
+      "name": "Önizşarj - BESA NOVA PLAZA",
+      "lat": 39.861997445052964,
+      "lon": 32.64304577506425,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461920",
+      "name": "AstorŞarj - Şa-ra",
+      "lat": 39.89929553996373,
+      "lon": 32.693014368444324,
+      "power_kw": 160.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461904",
+      "name": "5Şarj - Borusan Oto Çayyolu",
+      "lat": 39.87881853276909,
+      "lon": 32.655868392509774,
+      "power_kw": 180.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461913",
+      "name": "Eşarj - Ankara Oto Etimesgut",
+      "lat": 39.89721454227595,
+      "lon": 32.68050762310372,
+      "power_kw": 180.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-191764",
+      "name": "EŞARJ - Shell Bilkent",
+      "lat": 39.88520571003815,
+      "lon": 32.76378409355209,
+      "power_kw": 45.0,
+      "district": "Çankaya",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165162",
+      "name": "Eşarj - Armada AVM, Ankara",
+      "lat": 39.913028,
+      "lon": 32.808847,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461895",
+      "name": "AstorŞarj - Yaşamkent",
+      "lat": 39.857607292350764,
+      "lon": 32.64550410870936,
+      "power_kw": 180.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461882",
+      "name": "e-POwer - Petrol Ofisi",
+      "lat": 39.838553727898955,
+      "lon": 32.58731780933647,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-235492",
+      "name": "CV CHARGING VEHICLES - CAPITAL CENTER ODC AVM",
+      "lat": 39.891275,
+      "lon": 32.807401,
+      "power_kw": 22.0,
+      "district": "ANKARA",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461923",
+      "name": "Oncharge - Tübitak Bilgem Yerleşkesi",
+      "lat": 39.89879633294771,
+      "lon": 32.700363267192415,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461915",
+      "name": "Eşarj - Otomol Etimesgut",
+      "lat": 39.8984776034352,
+      "lon": 32.68383245801374,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165149",
+      "name": "Eşarj - ANKAmall AVM, Ankara",
+      "lat": 39.952286,
+      "lon": 32.830296,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461905",
+      "name": "Önizşarj - Azel Urhan Kule",
+      "lat": 39.8766679536738,
+      "lon": 32.655795942772556,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461884",
+      "name": "WAT Mobilite",
+      "lat": 39.860205782269304,
+      "lon": 32.63306875706985,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165153",
+      "name": "Eşarj - Next Level AVM, Ankara",
+      "lat": 39.911362,
+      "lon": 32.811718,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461889",
+      "name": "ZES - Liberica Cafe",
+      "lat": 39.85742624370323,
+      "lon": 32.63594683904353,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461919",
+      "name": "Trugo - Gordion AVM",
+      "lat": 39.901189445703665,
+      "lon": 32.69125344244708,
+      "power_kw": 60.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-303568",
+      "name": "OtoPriz Kule Evo 2",
+      "lat": 39.874078,
+      "lon": 32.649612,
+      "power_kw": 120.0,
+      "district": "Çankaya",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461902",
+      "name": "Önizşarj - Elmar Tower",
+      "lat": 39.8768736189447,
+      "lon": 32.65282655564852,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461917",
+      "name": "AstorŞarj - Ağaçlı BMW Servisi",
+      "lat": 39.900276745037246,
+      "lon": 32.68384695699933,
+      "power_kw": 160.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165142",
+      "name": "Eşarj - Kentpark AVM, Ankara",
+      "lat": 39.909901,
+      "lon": 32.775925,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165159",
+      "name": "Eşarj - Cepa Ofis, Çankaya",
+      "lat": 39.912705,
+      "lon": 32.778037,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461908",
+      "name": "ZES - Türkiye Petrolleri Etimesgut",
+      "lat": 39.8924953802954,
+      "lon": 32.674498972242645,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-114416",
+      "name": "5Şarj - Petrol Ofisi",
+      "lat": 39.905695,
+      "lon": 32.703788,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461894",
+      "name": "ZES - Besa Karina",
+      "lat": 39.85598810849868,
+      "lon": 32.64558110126143,
+      "power_kw": 60.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-274560",
+      "name": "OnCharge - Nev 201",
+      "lat": 39.889117,
+      "lon": 32.813922,
+      "power_kw": 60.0,
+      "district": "Çankaya",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461912",
+      "name": "Interdata - Ekrem Usta Restoran",
+      "lat": 39.895782618168965,
+      "lon": 32.67946845114818,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461927",
+      "name": "Önizşarj - Galeria AVM Ankara",
+      "lat": 39.89531074542907,
+      "lon": 32.70393804948799,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461888",
+      "name": "EPSIS - ANKA CADDE",
+      "lat": 39.8612356586691,
+      "lon": 32.63757180975642,
+      "power_kw": 30.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165164",
+      "name": "Eşarj - Armada AVM, Ankara",
+      "lat": 39.912127,
+      "lon": 32.810264,
+      "power_kw": 45.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-462539",
+      "name": "ODTU Teknokent Gumus Bloklar",
+      "lat": 39.90005472241458,
+      "lon": 32.77459503250134,
+      "power_kw": 22.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-461925",
+      "name": "Eşarj - CarrefourSA Ümitköy",
+      "lat": 39.89543003688365,
+      "lon": 32.70192186294821,
+      "power_kw": 120.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ocm-165151",
+      "name": "Eşarj - Aytemiz, Yenimahalle",
+      "lat": 39.97113,
+      "lon": 32.771179,
+      "power_kw": 45.0,
+      "district": "Ankara",
+      "provider": "Open Charge Map Contributors",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "edges": [
+    [
+      [
+        5,
+        3.6858,
+        4.535
+      ],
+      [
+        9,
+        6.7621,
+        7.3433
+      ],
+      [
+        10,
+        2.8856,
+        3.765
+      ],
+      [
+        11,
+        4.9271,
+        7.6783
+      ],
+      [
+        13,
+        5.4531,
+        6.1683
+      ],
+      [
+        14,
+        3.6503,
+        4.0867
+      ],
+      [
+        15,
+        4.0229,
+        4.295
+      ],
+      [
+        19,
+        5.3628,
+        6.2183
+      ],
+      [
+        22,
+        13.223,
+        12.5317
+      ],
+      [
+        44,
+        3.3474,
+        4.255
+      ]
+    ],
+    [
+      [
+        5,
+        25.7116,
+        23.2983
+      ],
+      [
+        6,
+        21.9938,
+        22.215
+      ],
+      [
+        10,
+        26.8615,
+        24.9117
+      ],
+      [
+        18,
+        20.6433,
+        21.3683
+      ],
+      [
+        23,
+        13.0016,
+        12.8767
+      ],
+      [
+        25,
+        4.7881,
+        5.3867
+      ],
+      [
+        56,
+        26.1489,
+        24.3917
+      ]
+    ],
+    [
+      [
+        3,
+        14.8634,
+        18.41
+      ],
+      [
+        7,
+        5.1087,
+        8.235
+      ],
+      [
+        17,
+        10.3568,
+        12.7867
+      ],
+      [
+        28,
+        6.3163,
+        7.8417
+      ],
+      [
+        31,
+        14.5469,
+        17.64
+      ],
+      [
+        40,
+        6.5178,
+        9.5517
+      ],
+      [
+        84,
+        14.3492,
+        17.235
+      ]
+    ],
+    [
+      [
+        2,
+        14.7357,
+        18.3683
+      ],
+      [
+        7,
+        16.1491,
+        18.9817
+      ],
+      [
+        28,
+        10.971,
+        15.085
+      ],
+      [
+        31,
+        2.3482,
+        3.8083
+      ],
+      [
+        36,
+        4.747,
+        7.7867
+      ],
+      [
+        39,
+        5.3234,
+        7.795
+      ],
+      [
+        48,
+        0.9562,
+        1.98
+      ],
+      [
+        54,
+        3.4895,
+        6.4433
+      ],
+      [
+        70,
+        0.3534,
+        0.8567
+      ],
+      [
+        77,
+        2.3276,
+        4.0033
+      ],
+      [
+        84,
+        2.1504,
+        3.4033
+      ],
+      [
+        88,
+        1.0357,
+        2.245
+      ],
+      [
+        92,
+        1.0387,
+        2.125
+      ]
+    ],
+    [
+      [
+        27,
+        1.3532,
+        2.435
+      ],
+      [
+        33,
+        12.7943,
+        12.93
+      ],
+      [
+        35,
+        12.5049,
+        13.2
+      ],
+      [
+        37,
+        8.7175,
+        9.9233
+      ],
+      [
+        58,
+        11.8949,
+        12.2833
+      ],
+      [
+        69,
+        12.3481,
+        13.1717
+      ],
+      [
+        86,
+        11.5445,
+        11.8967
+      ]
+    ],
+    [
+      [
+        0,
+        5.1862,
+        5.6283
+      ],
+      [
+        1,
+        26.667,
+        24.65
+      ],
+      [
+        6,
+        4.8817,
+        6.7817
+      ],
+      [
+        9,
+        6.3411,
+        6.93
+      ],
+      [
+        10,
+        1.1499,
+        1.6133
+      ],
+      [
+        11,
+        4.0149,
+        6.4183
+      ],
+      [
+        15,
+        3.6018,
+        3.8817
+      ],
+      [
+        18,
+        7.7674,
+        8.7683
+      ],
+      [
+        19,
+        3.8491,
+        5.5617
+      ],
+      [
+        23,
+        13.7171,
+        12.855
+      ],
+      [
+        25,
+        22.1332,
+        20.085
+      ],
+      [
+        26,
+        3.6356,
+        4.8917
+      ],
+      [
+        44,
+        2.0667,
+        2.9117
+      ],
+      [
+        56,
+        4.5917,
+        5.225
+      ],
+      [
+        72,
+        4.8927,
+        6.5667
+      ]
+    ],
+    [
+      [
+        1,
+        24.6265,
+        23.7617
+      ],
+      [
+        5,
+        4.4188,
+        5.07
+      ],
+      [
+        10,
+        5.3753,
+        6.4117
+      ],
+      [
+        11,
+        6.8346,
+        9.41
+      ],
+      [
+        18,
+        2.7621,
+        3.55
+      ],
+      [
+        19,
+        6.6766,
+        7.6667
+      ],
+      [
+        23,
+        11.6767,
+        11.9667
+      ],
+      [
+        25,
+        20.0928,
+        19.1967
+      ],
+      [
+        26,
+        6.7459,
+        7.845
+      ],
+      [
+        56,
+        3.8611,
+        4.885
+      ]
+    ],
+    [
+      [
+        2,
+        4.8709,
+        7.7533
+      ],
+      [
+        3,
+        15.7283,
+        18.5333
+      ],
+      [
+        17,
+        13.7107,
+        16.6233
+      ],
+      [
+        28,
+        9.6701,
+        11.6783
+      ],
+      [
+        31,
+        15.4118,
+        17.7633
+      ],
+      [
+        40,
+        10.4105,
+        13.36
+      ],
+      [
+        84,
+        15.2141,
+        17.3583
+      ]
+    ],
+    [
+      [
+        21,
+        4.2846,
+        7.2233
+      ],
+      [
+        30,
+        6.7269,
+        9.6117
+      ],
+      [
+        43,
+        2.1824,
+        3.9117
+      ],
+      [
+        46,
+        2.9558,
+        4.1017
+      ],
+      [
+        51,
+        3.2161,
+        3.8983
+      ],
+      [
+        53,
+        2.3511,
+        4.5633
+      ],
+      [
+        65,
+        6.2588,
+        8.19
+      ],
+      [
+        81,
+        2.2202,
+        3.775
+      ],
+      [
+        82,
+        2.9006,
+        4.835
+      ],
+      [
+        91,
+        2.1436,
+        3.7733
+      ]
+    ],
+    [
+      [
+        0,
+        7.412,
+        8.82
+      ],
+      [
+        5,
+        7.1813,
+        8.8083
+      ],
+      [
+        10,
+        6.0869,
+        6.9
+      ],
+      [
+        14,
+        7.9415,
+        9.8333
+      ],
+      [
+        15,
+        3.1047,
+        3.3083
+      ],
+      [
+        22,
+        6.9702,
+        5.95
+      ],
+      [
+        44,
+        6.0121,
+        7.2033
+      ]
+    ],
+    [
+      [
+        0,
+        5.0977,
+        6.1083
+      ],
+      [
+        1,
+        27.6821,
+        25.65
+      ],
+      [
+        5,
+        2.0872,
+        3.695
+      ],
+      [
+        6,
+        5.7901,
+        7.43
+      ],
+      [
+        9,
+        6.1235,
+        6.9383
+      ],
+      [
+        11,
+        2.4288,
+        6.1083
+      ],
+      [
+        13,
+        6.5029,
+        7.635
+      ],
+      [
+        14,
+        4.7001,
+        5.5533
+      ],
+      [
+        15,
+        3.3842,
+        3.89
+      ],
+      [
+        18,
+        8.6758,
+        9.4167
+      ],
+      [
+        19,
+        2.8645,
+        4.795
+      ],
+      [
+        22,
+        12.5844,
+        12.1267
+      ],
+      [
+        23,
+        14.7322,
+        13.855
+      ],
+      [
+        25,
+        23.1483,
+        21.085
+      ],
+      [
+        26,
+        2.6511,
+        4.125
+      ],
+      [
+        44,
+        1.9781,
+        3.3917
+      ],
+      [
+        56,
+        4.7104,
+        5.4783
+      ],
+      [
+        72,
+        3.9081,
+        5.8
+      ]
+    ],
+    [
+      [
+        0,
+        3.6946,
+        6.3467
+      ],
+      [
+        5,
+        4.8983,
+        7.805
+      ],
+      [
+        6,
+        8.1919,
+        10.9383
+      ],
+      [
+        10,
+        3.2339,
+        6.3117
+      ],
+      [
+        12,
+        3.0497,
+        5.4817
+      ],
+      [
+        13,
+        6.2815,
+        9.67
+      ],
+      [
+        14,
+        4.4787,
+        7.5883
+      ],
+      [
+        15,
+        5.2185,
+        7.775
+      ],
+      [
+        19,
+        3.3438,
+        5.94
+      ],
+      [
+        22,
+        14.2627,
+        15.7933
+      ],
+      [
+        26,
+        5.125,
+        7.605
+      ],
+      [
+        44,
+        4.0723,
+        6.69
+      ],
+      [
+        55,
+        4.0083,
+        7.165
+      ],
+      [
+        66,
+        3.843,
+        6.6067
+      ],
+      [
+        72,
+        6.52,
+        9.7483
+      ],
+      [
+        90,
+        3.7419,
+        6.8517
+      ]
+    ],
+    [
+      [
+        11,
+        3.8641,
+        7.1933
+      ],
+      [
+        14,
+        7.7204,
+        8.1367
+      ],
+      [
+        19,
+        3.6074,
+        4.73
+      ],
+      [
+        26,
+        4.5495,
+        5.0833
+      ],
+      [
+        46,
+        5.2145,
+        6.6433
+      ],
+      [
+        55,
+        4.2658,
+        4.665
+      ],
+      [
+        58,
+        6.425,
+        6.6533
+      ],
+      [
+        66,
+        4.3247,
+        5.0033
+      ],
+      [
+        75,
+        4.4328,
+        5.0317
+      ],
+      [
+        86,
+        6.8759,
+        7.4883
+      ],
+      [
+        90,
+        4.2235,
+        5.2483
+      ]
+    ],
+    [
+      [
+        0,
+        4.2202,
+        4.4717
+      ],
+      [
+        10,
+        7.1058,
+        8.2367
+      ],
+      [
+        11,
+        6.1219,
+        9.55
+      ],
+      [
+        14,
+        2.0451,
+        2.5517
+      ],
+      [
+        33,
+        6.3347,
+        8.8517
+      ],
+      [
+        37,
+        7.059,
+        9.2933
+      ],
+      [
+        69,
+        6.8132,
+        9.91
+      ]
+    ],
+    [
+      [
+        0,
+        2.6774,
+        3.185
+      ],
+      [
+        9,
+        8.2359,
+        10.3117
+      ],
+      [
+        10,
+        5.2668,
+        6.84
+      ],
+      [
+        11,
+        4.6269,
+        8.285
+      ],
+      [
+        12,
+        5.8377,
+        7.09
+      ],
+      [
+        13,
+        3.6956,
+        5.0
+      ],
+      [
+        15,
+        6.4041,
+        7.37
+      ],
+      [
+        22,
+        15.6372,
+        15.345
+      ],
+      [
+        44,
+        5.5978,
+        7.4083
+      ],
+      [
+        90,
+        6.0375,
+        7.6383
+      ]
+    ],
+    [
+      [
+        0,
+        4.3073,
+        5.5117
+      ],
+      [
+        5,
+        4.7197,
+        6.235
+      ],
+      [
+        9,
+        4.1201,
+        5.1967
+      ],
+      [
+        10,
+        3.6318,
+        4.7017
+      ],
+      [
+        11,
+        4.8558,
+        7.4017
+      ],
+      [
+        14,
+        4.8368,
+        6.525
+      ],
+      [
+        22,
+        10.581,
+        10.385
+      ],
+      [
+        44,
+        2.9075,
+        3.895
+      ]
+    ],
+    [
+      [
+        35,
+        10.9024,
+        12.305
+      ],
+      [
+        36,
+        4.2337,
+        5.02
+      ],
+      [
+        41,
+        1.8506,
+        2.685
+      ],
+      [
+        52,
+        2.4595,
+        2.9033
+      ],
+      [
+        54,
+        3.7264,
+        4.55
+      ],
+      [
+        62,
+        1.6554,
+        2.2483
+      ],
+      [
+        64,
+        1.5827,
+        2.2
+      ],
+      [
+        71,
+        1.8405,
+        2.7583
+      ],
+      [
+        77,
+        1.8576,
+        2.5117
+      ],
+      [
+        80,
+        2.8039,
+        3.785
+      ],
+      [
+        83,
+        1.8271,
+        2.5083
+      ],
+      [
+        87,
+        1.3621,
+        1.6083
+      ]
+    ],
+    [
+      [
+        2,
+        10.7157,
+        11.225
+      ],
+      [
+        7,
+        14.4959,
+        16.0583
+      ],
+      [
+        28,
+        6.951,
+        7.9417
+      ],
+      [
+        31,
+        8.592,
+        12.6833
+      ],
+      [
+        34,
+        4.5329,
+        5.4383
+      ],
+      [
+        40,
+        8.7288,
+        10.1767
+      ],
+      [
+        57,
+        3.6463,
+        4.9267
+      ],
+      [
+        84,
+        8.3943,
+        12.2783
+      ],
+      [
+        93,
+        5.6355,
+        7.4617
+      ]
+    ],
+    [
+      [
+        1,
+        23.344,
+        23.9033
+      ],
+      [
+        5,
+        7.0758,
+        7.28
+      ],
+      [
+        6,
+        2.761,
+        3.58
+      ],
+      [
+        10,
+        8.0323,
+        8.6217
+      ],
+      [
+        19,
+        9.3336,
+        9.8767
+      ],
+      [
+        23,
+        9.2749,
+        11.9933
+      ],
+      [
+        25,
+        18.8102,
+        19.3383
+      ],
+      [
+        26,
+        9.4029,
+        10.055
+      ],
+      [
+        56,
+        5.4179,
+        6.585
+      ]
+    ],
+    [
+      [
+        0,
+        5.3503,
+        6.8983
+      ],
+      [
+        5,
+        4.4465,
+        6.04
+      ],
+      [
+        6,
+        7.582,
+        8.5717
+      ],
+      [
+        10,
+        3.2248,
+        4.3233
+      ],
+      [
+        11,
+        2.5505,
+        6.3983
+      ],
+      [
+        12,
+        3.0008,
+        5.205
+      ],
+      [
+        18,
+        10.4677,
+        10.5583
+      ],
+      [
+        26,
+        2.8703,
+        4.175
+      ],
+      [
+        44,
+        3.6206,
+        4.925
+      ],
+      [
+        55,
+        3.885,
+        4.5733
+      ],
+      [
+        56,
+        5.0675,
+        5.9967
+      ],
+      [
+        72,
+        4.2653,
+        6.3183
+      ],
+      [
+        90,
+        3.8427,
+        5.1567
+      ],
+      [
+        93,
+        9.007,
+        9.8983
+      ]
+    ],
+    [
+      [
+        30,
+        4.7724,
+        9.665
+      ],
+      [
+        35,
+        10.1915,
+        13.58
+      ],
+      [
+        36,
+        3.2836,
+        5.7517
+      ],
+      [
+        39,
+        6.7097,
+        9.6383
+      ],
+      [
+        48,
+        6.7275,
+        9.3483
+      ],
+      [
+        54,
+        4.5248,
+        7.7533
+      ],
+      [
+        65,
+        5.0029,
+        9.1083
+      ],
+      [
+        88,
+        6.7248,
+        9.0183
+      ]
+    ],
+    [
+      [
+        8,
+        4.0577,
+        6.025
+      ],
+      [
+        30,
+        3.3439,
+        7.31
+      ],
+      [
+        51,
+        3.5993,
+        6.13
+      ],
+      [
+        53,
+        5.1732,
+        7.885
+      ],
+      [
+        59,
+        4.3942,
+        6.885
+      ],
+      [
+        65,
+        3.2424,
+        6.235
+      ],
+      [
+        81,
+        4.8649,
+        8.25
+      ],
+      [
+        91,
+        4.9656,
+        7.095
+      ]
+    ],
+    [
+      [
+        0,
+        13.1629,
+        13.6683
+      ],
+      [
+        9,
+        6.1715,
+        5.2817
+      ],
+      [
+        10,
+        11.8378,
+        11.7483
+      ],
+      [
+        11,
+        13.7114,
+        15.5583
+      ],
+      [
+        14,
+        13.6924,
+        14.6817
+      ],
+      [
+        15,
+        8.8556,
+        8.1567
+      ],
+      [
+        44,
+        11.7631,
+        12.0517
+      ]
+    ],
+    [
+      [
+        1,
+        15.3717,
+        15.3083
+      ],
+      [
+        5,
+        13.3301,
+        12.5217
+      ],
+      [
+        6,
+        9.6123,
+        11.4383
+      ],
+      [
+        10,
+        14.48,
+        14.135
+      ],
+      [
+        18,
+        8.2618,
+        10.5917
+      ],
+      [
+        25,
+        10.838,
+        10.7433
+      ],
+      [
+        56,
+        13.7674,
+        13.615
+      ]
+    ],
+    [
+      [
+        49,
+        1.863,
+        2.4817
+      ],
+      [
+        61,
+        2.3619,
+        3.5083
+      ],
+      [
+        63,
+        0.5626,
+        0.7083
+      ],
+      [
+        73,
+        0.6057,
+        1.0933
+      ],
+      [
+        78,
+        0.6554,
+        2.0317
+      ],
+      [
+        79,
+        0.2706,
+        0.97
+      ],
+      [
+        89,
+        2.8301,
+        3.96
+      ]
+    ],
+    [
+      [
+        1,
+        4.6625,
+        6.725
+      ],
+      [
+        5,
+        22.0315,
+        20.325
+      ],
+      [
+        6,
+        18.3138,
+        19.2417
+      ],
+      [
+        10,
+        23.1814,
+        21.9383
+      ],
+      [
+        18,
+        16.9632,
+        18.395
+      ],
+      [
+        23,
+        9.3215,
+        9.9033
+      ],
+      [
+        56,
+        22.4688,
+        21.4183
+      ]
+    ],
+    [
+      [
+        5,
+        4.1293,
+        6.33
+      ],
+      [
+        6,
+        6.9879,
+        8.395
+      ],
+      [
+        10,
+        2.4532,
+        3.79
+      ],
+      [
+        11,
+        4.0437,
+        7.8067
+      ],
+      [
+        12,
+        4.3975,
+        6.42
+      ],
+      [
+        18,
+        9.8736,
+        10.3817
+      ],
+      [
+        19,
+        2.2068,
+        3.82
+      ],
+      [
+        44,
+        4.0699,
+        5.8783
+      ],
+      [
+        56,
+        3.6085,
+        4.7783
+      ],
+      [
+        57,
+        7.447,
+        8.5717
+      ],
+      [
+        72,
+        0.6925,
+        3.1267
+      ],
+      [
+        93,
+        7.5479,
+        8.68
+      ]
+    ],
+    [
+      [
+        4,
+        1.2542,
+        2.2767
+      ],
+      [
+        33,
+        12.5427,
+        12.8017
+      ],
+      [
+        35,
+        12.0002,
+        13.0517
+      ],
+      [
+        37,
+        8.4659,
+        9.795
+      ],
+      [
+        58,
+        11.6433,
+        12.155
+      ],
+      [
+        69,
+        12.0965,
+        13.0433
+      ],
+      [
+        86,
+        11.2929,
+        11.7683
+      ]
+    ],
+    [
+      [
+        2,
+        11.4015,
+        11.74
+      ],
+      [
+        3,
+        8.2337,
+        11.555
+      ],
+      [
+        7,
+        15.1816,
+        16.5733
+      ],
+      [
+        17,
+        6.5495,
+        8.2783
+      ],
+      [
+        31,
+        7.9172,
+        10.785
+      ],
+      [
+        40,
+        9.3053,
+        9.4217
+      ],
+      [
+        48,
+        8.6547,
+        11.9517
+      ],
+      [
+        70,
+        8.587,
+        12.4117
+      ],
+      [
+        84,
+        7.7194,
+        10.38
+      ],
+      [
+        88,
+        8.7342,
+        12.2167
+      ]
+    ],
+    [
+      [
+        32,
+        6.9684,
+        5.465
+      ],
+      [
+        42,
+        4.544,
+        3.34
+      ],
+      [
+        60,
+        8.3808,
+        7.7783
+      ],
+      [
+        68,
+        9.3496,
+        7.4133
+      ],
+      [
+        74,
+        12.0139,
+        10.0567
+      ],
+      [
+        78,
+        11.9315,
+        9.005
+      ],
+      [
+        89,
+        11.7023,
+        9.4267
+      ]
+    ],
+    [
+      [
+        8,
+        4.5536,
+        6.6683
+      ],
+      [
+        20,
+        3.5863,
+        7.0217
+      ],
+      [
+        21,
+        3.8927,
+        6.8417
+      ],
+      [
+        51,
+        3.9116,
+        6.3133
+      ],
+      [
+        53,
+        3.6474,
+        6.6617
+      ],
+      [
+        65,
+        0.9209,
+        2.3133
+      ],
+      [
+        91,
+        3.4399,
+        5.8717
+      ]
+    ],
+    [
+      [
+        2,
+        16.249,
+        18.2733
+      ],
+      [
+        3,
+        3.437,
+        4.5917
+      ],
+      [
+        7,
+        17.5384,
+        17.9733
+      ],
+      [
+        17,
+        12.1013,
+        15.9433
+      ],
+      [
+        28,
+        13.2823,
+        16.5433
+      ],
+      [
+        39,
+        7.2142,
+        8.5
+      ],
+      [
+        52,
+        1.6025,
+        1.93
+      ],
+      [
+        59,
+        9.0284,
+        8.8467
+      ],
+      [
+        62,
+        1.6652,
+        2.3033
+      ],
+      [
+        64,
+        2.4084,
+        3.245
+      ],
+      [
+        70,
+        3.7904,
+        5.4483
+      ],
+      [
+        71,
+        1.9562,
+        2.1717
+      ],
+      [
+        77,
+        1.5884,
+        2.1083
+      ],
+      [
+        80,
+        1.947,
+        2.8117
+      ],
+      [
+        84,
+        0.1934,
+        0.8033
+      ],
+      [
+        88,
+        2.9602,
+        5.33
+      ]
+    ],
+    [
+      [
+        29,
+        9.484,
+        7.9083
+      ],
+      [
+        42,
+        4.5086,
+        5.0667
+      ],
+      [
+        60,
+        1.4476,
+        2.9417
+      ],
+      [
+        61,
+        5.089,
+        4.7683
+      ],
+      [
+        68,
+        2.4164,
+        2.5767
+      ],
+      [
+        74,
+        5.0807,
+        5.22
+      ],
+      [
+        78,
+        4.9983,
+        4.1683
+      ],
+      [
+        89,
+        4.7691,
+        4.59
+      ]
+    ],
+    [
+      [
+        4,
+        12.2881,
+        10.7717
+      ],
+      [
+        13,
+        5.9008,
+        8.435
+      ],
+      [
+        27,
+        11.5024,
+        9.695
+      ],
+      [
+        37,
+        8.3638,
+        9.1317
+      ],
+      [
+        46,
+        3.0511,
+        4.81
+      ],
+      [
+        55,
+        2.3843,
+        2.9633
+      ],
+      [
+        58,
+        0.824,
+        0.995
+      ],
+      [
+        66,
+        3.2037,
+        4.6283
+      ],
+      [
+        69,
+        1.1528,
+        2.19
+      ],
+      [
+        75,
+        2.5694,
+        3.6083
+      ],
+      [
+        86,
+        1.2748,
+        1.83
+      ],
+      [
+        90,
+        4.1162,
+        5.4767
+      ]
+    ],
+    [
+      [
+        17,
+        6.9516,
+        8.5167
+      ],
+      [
+        40,
+        14.6386,
+        14.0567
+      ],
+      [
+        43,
+        8.166,
+        8.82
+      ],
+      [
+        56,
+        8.1266,
+        9.3683
+      ],
+      [
+        57,
+        1.0999,
+        1.915
+      ],
+      [
+        81,
+        8.2038,
+        8.6833
+      ],
+      [
+        82,
+        8.1739,
+        9.2367
+      ],
+      [
+        93,
+        2.1547,
+        2.7083
+      ]
+    ],
+    [
+      [
+        4,
+        13.6914,
+        13.5533
+      ],
+      [
+        16,
+        10.3023,
+        12.4417
+      ],
+      [
+        20,
+        8.4683,
+        12.0533
+      ],
+      [
+        27,
+        12.9057,
+        12.4767
+      ],
+      [
+        36,
+        6.3441,
+        7.9233
+      ],
+      [
+        37,
+        10.428,
+        11.455
+      ],
+      [
+        48,
+        9.7244,
+        12.7067
+      ],
+      [
+        54,
+        8.2925,
+        10.4133
+      ],
+      [
+        88,
+        9.7217,
+        12.3767
+      ],
+      [
+        92,
+        9.8069,
+        12.76
+      ]
+    ],
+    [
+      [
+        3,
+        4.5389,
+        7.495
+      ],
+      [
+        16,
+        4.2528,
+        5.7267
+      ],
+      [
+        20,
+        3.6923,
+        6.9567
+      ],
+      [
+        35,
+        7.3163,
+        9.41
+      ],
+      [
+        48,
+        3.6748,
+        5.9917
+      ],
+      [
+        54,
+        2.243,
+        3.6983
+      ],
+      [
+        88,
+        3.6722,
+        5.6617
+      ],
+      [
+        92,
+        3.7573,
+        6.045
+      ]
+    ],
+    [
+      [
+        4,
+        9.2254,
+        10.5217
+      ],
+      [
+        13,
+        7.8886,
+        10.3067
+      ],
+      [
+        27,
+        8.4396,
+        9.445
+      ],
+      [
+        33,
+        8.032,
+        10.09
+      ],
+      [
+        35,
+        8.624,
+        10.4433
+      ],
+      [
+        58,
+        7.1327,
+        9.4433
+      ],
+      [
+        69,
+        7.5859,
+        10.3317
+      ],
+      [
+        86,
+        6.7822,
+        9.0567
+      ]
+    ],
+    [
+      [
+        45,
+        3.5535,
+        4.2317
+      ],
+      [
+        47,
+        2.3061,
+        2.9617
+      ],
+      [
+        50,
+        3.2515,
+        4.445
+      ],
+      [
+        67,
+        3.689,
+        4.8767
+      ],
+      [
+        76,
+        3.3627,
+        4.3683
+      ],
+      [
+        85,
+        3.4775,
+        4.7733
+      ],
+      [
+        89,
+        3.8278,
+        4.735
+      ]
+    ],
+    [
+      [
+        3,
+        4.4386,
+        5.6083
+      ],
+      [
+        20,
+        6.4824,
+        9.4283
+      ],
+      [
+        31,
+        3.8135,
+        4.2267
+      ],
+      [
+        51,
+        3.7189,
+        5.6567
+      ],
+      [
+        59,
+        2.1041,
+        4.1633
+      ],
+      [
+        81,
+        3.9876,
+        6.0667
+      ],
+      [
+        82,
+        4.057,
+        6.205
+      ],
+      [
+        84,
+        3.6158,
+        3.8217
+      ]
+    ],
+    [
+      [
+        2,
+        6.8912,
+        9.1133
+      ],
+      [
+        7,
+        10.7078,
+        12.625
+      ],
+      [
+        17,
+        7.9551,
+        8.5267
+      ],
+      [
+        28,
+        7.1248,
+        7.2583
+      ],
+      [
+        34,
+        11.8643,
+        13.6283
+      ],
+      [
+        57,
+        11.6014,
+        13.4533
+      ],
+      [
+        93,
+        12.9669,
+        15.6517
+      ]
+    ],
+    [
+      [
+        16,
+        2.0031,
+        3.0067
+      ],
+      [
+        49,
+        1.2703,
+        2.0533
+      ],
+      [
+        52,
+        2.8944,
+        3.9533
+      ],
+      [
+        64,
+        1.3271,
+        2.9817
+      ],
+      [
+        71,
+        1.5849,
+        3.54
+      ],
+      [
+        77,
+        2.2315,
+        3.3817
+      ],
+      [
+        80,
+        3.2388,
+        4.835
+      ],
+      [
+        83,
+        0.2223,
+        0.8567
+      ],
+      [
+        87,
+        1.1065,
+        2.39
+      ]
+    ],
+    [
+      [
+        29,
+        7.3111,
+        6.54
+      ],
+      [
+        32,
+        2.4244,
+        2.125
+      ],
+      [
+        60,
+        3.8368,
+        4.4383
+      ],
+      [
+        68,
+        4.8056,
+        4.0733
+      ],
+      [
+        74,
+        7.4699,
+        6.7167
+      ],
+      [
+        78,
+        7.3875,
+        5.665
+      ],
+      [
+        89,
+        7.1583,
+        6.0867
+      ]
+    ],
+    [
+      [
+        8,
+        4.0257,
+        5.1317
+      ],
+      [
+        34,
+        8.5746,
+        9.24
+      ],
+      [
+        46,
+        2.5043,
+        4.7867
+      ],
+      [
+        51,
+        2.2069,
+        2.9367
+      ],
+      [
+        57,
+        7.6909,
+        9.51
+      ],
+      [
+        59,
+        3.0019,
+        3.6917
+      ],
+      [
+        66,
+        2.9817,
+        5.28
+      ],
+      [
+        81,
+        1.211,
+        2.8133
+      ],
+      [
+        82,
+        1.5934,
+        3.7633
+      ],
+      [
+        91,
+        3.2003,
+        5.6367
+      ]
+    ],
+    [
+      [
+        0,
+        3.2927,
+        5.225
+      ],
+      [
+        5,
+        4.1334,
+        5.04
+      ],
+      [
+        9,
+        6.068,
+        6.8333
+      ],
+      [
+        10,
+        2.469,
+        3.5467
+      ],
+      [
+        11,
+        3.0044,
+        5.82
+      ],
+      [
+        14,
+        3.9841,
+        5.4483
+      ],
+      [
+        15,
+        3.4847,
+        4.0033
+      ],
+      [
+        19,
+        3.4401,
+        4.36
+      ],
+      [
+        22,
+        12.5288,
+        12.0217
+      ],
+      [
+        26,
+        4.2978,
+        5.9267
+      ],
+      [
+        72,
+        5.5549,
+        7.6017
+      ]
+    ],
+    [
+      [
+        38,
+        2.8304,
+        3.3667
+      ],
+      [
+        47,
+        1.4647,
+        2.1367
+      ],
+      [
+        50,
+        2.2762,
+        3.38
+      ],
+      [
+        61,
+        0.9703,
+        1.8667
+      ],
+      [
+        67,
+        1.2987,
+        2.3617
+      ],
+      [
+        74,
+        0.3142,
+        0.85
+      ],
+      [
+        76,
+        0.4009,
+        0.9717
+      ],
+      [
+        85,
+        1.3715,
+        2.4933
+      ],
+      [
+        89,
+        0.2743,
+        0.5033
+      ]
+    ],
+    [
+      [
+        8,
+        5.3045,
+        7.1133
+      ],
+      [
+        12,
+        2.7879,
+        4.125
+      ],
+      [
+        33,
+        3.0548,
+        4.5267
+      ],
+      [
+        43,
+        2.4519,
+        4.9317
+      ],
+      [
+        51,
+        3.4857,
+        4.9183
+      ],
+      [
+        55,
+        2.0942,
+        3.47
+      ],
+      [
+        58,
+        3.8787,
+        5.5217
+      ],
+      [
+        66,
+        1.2203,
+        2.9267
+      ],
+      [
+        69,
+        3.2949,
+        5.1933
+      ],
+      [
+        75,
+        2.2794,
+        4.115
+      ],
+      [
+        81,
+        2.4897,
+        4.795
+      ],
+      [
+        82,
+        3.1665,
+        6.2583
+      ],
+      [
+        90,
+        1.4438,
+        4.0583
+      ]
+    ],
+    [
+      [
+        38,
+        1.4975,
+        1.8433
+      ],
+      [
+        45,
+        1.4081,
+        1.9883
+      ],
+      [
+        50,
+        1.8838,
+        3.055
+      ],
+      [
+        74,
+        1.7222,
+        2.8383
+      ],
+      [
+        76,
+        1.2172,
+        2.125
+      ],
+      [
+        85,
+        1.4817,
+        3.2267
+      ],
+      [
+        89,
+        1.6824,
+        2.4917
+      ]
+    ],
+    [
+      [
+        3,
+        1.0082,
+        2.25
+      ],
+      [
+        20,
+        7.1928,
+        10.7233
+      ],
+      [
+        28,
+        11.3882,
+        15.565
+      ],
+      [
+        35,
+        10.4816,
+        13.2667
+      ],
+      [
+        36,
+        3.8129,
+        5.9817
+      ],
+      [
+        52,
+        2.3808,
+        4.69
+      ],
+      [
+        54,
+        2.5951,
+        4.615
+      ],
+      [
+        62,
+        1.4216,
+        3.6033
+      ],
+      [
+        70,
+        1.3615,
+        3.1067
+      ],
+      [
+        77,
+        1.7789,
+        4.2983
+      ],
+      [
+        88,
+        0.1414,
+        0.4167
+      ],
+      [
+        92,
+        0.2265,
+        0.8
+      ]
+    ],
+    [
+      [
+        24,
+        3.447,
+        4.53
+      ],
+      [
+        41,
+        2.1147,
+        3.4233
+      ],
+      [
+        63,
+        1.8574,
+        2.5167
+      ],
+      [
+        64,
+        1.9709,
+        3.175
+      ],
+      [
+        71,
+        2.2287,
+        3.7333
+      ],
+      [
+        73,
+        1.9718,
+        3.1617
+      ],
+      [
+        78,
+        2.8124,
+        4.5217
+      ],
+      [
+        79,
+        2.5374,
+        4.4317
+      ],
+      [
+        83,
+        2.0911,
+        3.2467
+      ],
+      [
+        87,
+        1.7503,
+        2.5833
+      ]
+    ],
+    [
+      [
+        38,
+        2.9567,
+        3.95
+      ],
+      [
+        45,
+        1.6548,
+        2.4533
+      ],
+      [
+        47,
+        1.8554,
+        3.6733
+      ],
+      [
+        61,
+        1.271,
+        2.015
+      ],
+      [
+        67,
+        0.6554,
+        1.025
+      ],
+      [
+        76,
+        1.464,
+        2.4633
+      ],
+      [
+        85,
+        0.444,
+        0.9217
+      ],
+      [
+        89,
+        1.9292,
+        2.9567
+      ]
+    ],
+    [
+      [
+        8,
+        4.3149,
+        5.37
+      ],
+      [
+        21,
+        3.5312,
+        7.0883
+      ],
+      [
+        30,
+        5.9111,
+        9.615
+      ],
+      [
+        39,
+        2.235,
+        2.7817
+      ],
+      [
+        43,
+        2.8336,
+        5.4167
+      ],
+      [
+        46,
+        3.7399,
+        6.6233
+      ],
+      [
+        53,
+        4.6108,
+        8.1567
+      ],
+      [
+        59,
+        1.2405,
+        1.8767
+      ],
+      [
+        65,
+        5.6283,
+        8.505
+      ],
+      [
+        81,
+        1.2775,
+        2.4417
+      ],
+      [
+        82,
+        1.6412,
+        3.3317
+      ],
+      [
+        91,
+        4.4033,
+        7.3667
+      ]
+    ],
+    [
+      [
+        16,
+        2.0407,
+        2.345
+      ],
+      [
+        31,
+        5.7379,
+        6.3217
+      ],
+      [
+        41,
+        1.4997,
+        2.4267
+      ],
+      [
+        48,
+        4.9705,
+        6.3117
+      ],
+      [
+        62,
+        2.7437,
+        3.3583
+      ],
+      [
+        64,
+        0.7849,
+        1.9883
+      ],
+      [
+        71,
+        0.3527,
+        0.8933
+      ],
+      [
+        77,
+        2.1148,
+        2.4833
+      ],
+      [
+        80,
+        0.3544,
+        1.2267
+      ],
+      [
+        83,
+        1.4711,
+        1.9967
+      ],
+      [
+        84,
+        5.5402,
+        5.9167
+      ],
+      [
+        87,
+        1.0112,
+        1.475
+      ],
+      [
+        92,
+        3.7954,
+        5.6967
+      ]
+    ],
+    [
+      [
+        8,
+        2.3018,
+        4.6433
+      ],
+      [
+        21,
+        2.501,
+        5.1417
+      ],
+      [
+        30,
+        4.174,
+        7.7467
+      ],
+      [
+        51,
+        2.5437,
+        4.7167
+      ],
+      [
+        59,
+        3.3387,
+        5.4717
+      ],
+      [
+        65,
+        3.7059,
+        6.325
+      ],
+      [
+        81,
+        3.8094,
+        6.8367
+      ],
+      [
+        91,
+        0.2392,
+        1.0033
+      ]
+    ],
+    [
+      [
+        3,
+        3.5308,
+        6.4083
+      ],
+      [
+        16,
+        3.6324,
+        4.995
+      ],
+      [
+        20,
+        5.7478,
+        9.5367
+      ],
+      [
+        35,
+        8.9269,
+        11.175
+      ],
+      [
+        36,
+        2.2582,
+        3.89
+      ],
+      [
+        48,
+        2.6667,
+        4.905
+      ],
+      [
+        70,
+        3.8842,
+        7.265
+      ],
+      [
+        88,
+        2.664,
+        4.575
+      ],
+      [
+        92,
+        2.7492,
+        4.9583
+      ]
+    ],
+    [
+      [
+        11,
+        5.9683,
+        9.4467
+      ],
+      [
+        12,
+        3.1459,
+        4.0733
+      ],
+      [
+        19,
+        6.9576,
+        8.5933
+      ],
+      [
+        33,
+        1.6243,
+        1.5417
+      ],
+      [
+        46,
+        2.3263,
+        4.1617
+      ],
+      [
+        58,
+        2.4483,
+        2.5367
+      ],
+      [
+        66,
+        2.4789,
+        3.98
+      ],
+      [
+        69,
+        2.3409,
+        3.0417
+      ],
+      [
+        75,
+        0.705,
+        1.4933
+      ],
+      [
+        86,
+        2.8991,
+        3.3717
+      ],
+      [
+        90,
+        3.4891,
+        5.3317
+      ]
+    ],
+    [
+      [
+        1,
+        27.405,
+        25.9483
+      ],
+      [
+        5,
+        4.0728,
+        5.1867
+      ],
+      [
+        6,
+        4.8157,
+        6.03
+      ],
+      [
+        10,
+        4.916,
+        5.4833
+      ],
+      [
+        18,
+        6.1886,
+        7.5267
+      ],
+      [
+        19,
+        4.8538,
+        6.0117
+      ],
+      [
+        23,
+        14.4551,
+        14.1533
+      ],
+      [
+        25,
+        22.8712,
+        21.3833
+      ],
+      [
+        26,
+        4.1915,
+        5.2783
+      ],
+      [
+        34,
+        8.0745,
+        8.4933
+      ],
+      [
+        57,
+        7.1407,
+        7.2883
+      ],
+      [
+        72,
+        3.5718,
+        5.2217
+      ],
+      [
+        93,
+        7.2417,
+        7.3967
+      ]
+    ],
+    [
+      [
+        17,
+        5.606,
+        7.4617
+      ],
+      [
+        26,
+        7.527,
+        8.385
+      ],
+      [
+        34,
+        1.3373,
+        2.1467
+      ],
+      [
+        40,
+        13.4895,
+        14.15
+      ],
+      [
+        43,
+        8.1442,
+        9.5333
+      ],
+      [
+        56,
+        7.1584,
+        8.0517
+      ],
+      [
+        72,
+        6.9073,
+        8.3283
+      ],
+      [
+        93,
+        2.3679,
+        3.75
+      ]
+    ],
+    [
+      [
+        4,
+        11.6653,
+        11.195
+      ],
+      [
+        12,
+        3.8504,
+        4.3517
+      ],
+      [
+        27,
+        10.8796,
+        10.1183
+      ],
+      [
+        33,
+        1.3244,
+        2.0583
+      ],
+      [
+        37,
+        7.741,
+        9.555
+      ],
+      [
+        46,
+        3.5538,
+        5.6233
+      ],
+      [
+        55,
+        2.887,
+        3.7767
+      ],
+      [
+        69,
+        0.8782,
+        2.3
+      ],
+      [
+        75,
+        3.0721,
+        4.4217
+      ],
+      [
+        86,
+        0.6482,
+        1.7333
+      ]
+    ],
+    [
+      [
+        21,
+        7.349,
+        9.0217
+      ],
+      [
+        31,
+        4.7175,
+        4.925
+      ],
+      [
+        39,
+        1.3171,
+        1.7567
+      ],
+      [
+        43,
+        3.635,
+        7.3067
+      ],
+      [
+        51,
+        1.1369,
+        2.895
+      ],
+      [
+        53,
+        7.5236,
+        9.5133
+      ],
+      [
+        65,
+        7.1134,
+        9.605
+      ],
+      [
+        81,
+        2.0789,
+        4.3317
+      ],
+      [
+        82,
+        2.4426,
+        5.2217
+      ],
+      [
+        84,
+        4.5198,
+        4.52
+      ],
+      [
+        91,
+        7.316,
+        8.7233
+      ]
+    ],
+    [
+      [
+        29,
+        9.5844,
+        7.3733
+      ],
+      [
+        32,
+        1.0479,
+        1.8833
+      ],
+      [
+        42,
+        4.6089,
+        4.5317
+      ],
+      [
+        61,
+        5.8304,
+        5.76
+      ],
+      [
+        68,
+        2.5167,
+        2.0417
+      ],
+      [
+        74,
+        5.8221,
+        6.2117
+      ],
+      [
+        78,
+        5.7397,
+        5.16
+      ],
+      [
+        89,
+        5.5105,
+        5.5817
+      ]
+    ],
+    [
+      [
+        24,
+        1.9675,
+        2.76
+      ],
+      [
+        32,
+        5.8155,
+        6.5917
+      ],
+      [
+        45,
+        1.3848,
+        2.1683
+      ],
+      [
+        50,
+        1.8224,
+        2.515
+      ],
+      [
+        60,
+        4.7676,
+        4.7083
+      ],
+      [
+        67,
+        0.8449,
+        1.4967
+      ],
+      [
+        73,
+        2.4676,
+        3.235
+      ],
+      [
+        74,
+        1.2398,
+        2.7717
+      ],
+      [
+        76,
+        1.1939,
+        2.1783
+      ],
+      [
+        78,
+        1.784,
+        2.8133
+      ],
+      [
+        79,
+        2.1326,
+        3.1117
+      ],
+      [
+        85,
+        0.9177,
+        1.6283
+      ],
+      [
+        89,
+        0.6516,
+        1.8167
+      ]
+    ],
+    [
+      [
+        16,
+        1.9196,
+        2.8833
+      ],
+      [
+        31,
+        3.9451,
+        4.805
+      ],
+      [
+        48,
+        1.3375,
+        3.54
+      ],
+      [
+        52,
+        0.9847,
+        1.5383
+      ],
+      [
+        71,
+        1.3384,
+        1.78
+      ],
+      [
+        77,
+        0.3828,
+        1.1467
+      ],
+      [
+        80,
+        1.3291,
+        2.42
+      ],
+      [
+        84,
+        3.7473,
+        4.4
+      ],
+      [
+        88,
+        1.395,
+        3.61
+      ],
+      [
+        92,
+        1.1518,
+        2.9217
+      ]
+    ],
+    [
+      [
+        24,
+        1.8443,
+        3.365
+      ],
+      [
+        49,
+        1.3003,
+        1.7733
+      ],
+      [
+        64,
+        3.0368,
+        3.675
+      ],
+      [
+        73,
+        1.0756,
+        1.9133
+      ],
+      [
+        78,
+        1.9162,
+        3.2733
+      ],
+      [
+        79,
+        1.6412,
+        3.1833
+      ],
+      [
+        83,
+        3.157,
+        3.7467
+      ],
+      [
+        87,
+        2.8162,
+        3.0833
+      ]
+    ],
+    [
+      [
+        16,
+        1.3891,
+        1.73
+      ],
+      [
+        31,
+        5.0863,
+        5.7067
+      ],
+      [
+        41,
+        0.848,
+        1.8117
+      ],
+      [
+        49,
+        1.834,
+        2.7383
+      ],
+      [
+        52,
+        0.7849,
+        2.06
+      ],
+      [
+        63,
+        3.5384,
+        4.1083
+      ],
+      [
+        71,
+        0.4322,
+        1.145
+      ],
+      [
+        77,
+        1.4631,
+        1.8683
+      ],
+      [
+        80,
+        0.8765,
+        2.4733
+      ],
+      [
+        83,
+        0.8244,
+        1.635
+      ],
+      [
+        84,
+        4.8885,
+        5.3017
+      ],
+      [
+        87,
+        0.2206,
+        0.5483
+      ]
+    ],
+    [
+      [
+        8,
+        3.7273,
+        5.0067
+      ],
+      [
+        20,
+        7.3056,
+        10.795
+      ],
+      [
+        21,
+        3.0664,
+        5.18
+      ],
+      [
+        30,
+        4.7394,
+        7.785
+      ],
+      [
+        51,
+        3.0853,
+        4.6517
+      ],
+      [
+        53,
+        2.8211,
+        5.0
+      ],
+      [
+        59,
+        3.8803,
+        5.4067
+      ],
+      [
+        81,
+        4.3509,
+        6.7717
+      ],
+      [
+        91,
+        2.6136,
+        4.21
+      ]
+    ],
+    [
+      [
+        11,
+        5.8227,
+        10.4783
+      ],
+      [
+        12,
+        4.7536,
+        6.535
+      ],
+      [
+        33,
+        5.0205,
+        6.9367
+      ],
+      [
+        43,
+        5.451,
+        8.0533
+      ],
+      [
+        46,
+        3.1182,
+        5.565
+      ],
+      [
+        55,
+        4.0599,
+        5.88
+      ],
+      [
+        69,
+        5.2607,
+        7.6033
+      ],
+      [
+        75,
+        4.2451,
+        6.525
+      ],
+      [
+        82,
+        5.6908,
+        8.825
+      ],
+      [
+        86,
+        6.2953,
+        8.7667
+      ],
+      [
+        90,
+        4.3069,
+        7.045
+      ]
+    ],
+    [
+      [
+        38,
+        2.8754,
+        4.2583
+      ],
+      [
+        45,
+        1.187,
+        1.9733
+      ],
+      [
+        50,
+        0.9436,
+        2.045
+      ],
+      [
+        61,
+        0.8032,
+        1.535
+      ],
+      [
+        74,
+        1.5012,
+        2.8233
+      ],
+      [
+        76,
+        0.9962,
+        1.9833
+      ],
+      [
+        85,
+        0.2099,
+        0.76
+      ],
+      [
+        89,
+        1.4613,
+        2.4767
+      ]
+    ],
+    [
+      [
+        29,
+        7.1111,
+        5.8033
+      ],
+      [
+        32,
+        2.5079,
+        2.8633
+      ],
+      [
+        42,
+        2.1356,
+        2.9617
+      ],
+      [
+        60,
+        3.9203,
+        5.1767
+      ],
+      [
+        74,
+        7.5534,
+        7.455
+      ],
+      [
+        78,
+        7.471,
+        6.4033
+      ],
+      [
+        89,
+        7.2418,
+        6.825
+      ]
+    ],
+    [
+      [
+        4,
+        13.2853,
+        12.3683
+      ],
+      [
+        13,
+        6.0762,
+        8.7867
+      ],
+      [
+        27,
+        12.4995,
+        11.2917
+      ],
+      [
+        33,
+        0.9971,
+        1.5967
+      ],
+      [
+        37,
+        9.3609,
+        10.7283
+      ],
+      [
+        46,
+        3.2265,
+        5.3
+      ],
+      [
+        55,
+        2.5597,
+        3.4533
+      ],
+      [
+        58,
+        0.7124,
+        2.11
+      ],
+      [
+        66,
+        3.3791,
+        5.1183
+      ],
+      [
+        75,
+        2.7449,
+        4.0983
+      ],
+      [
+        86,
+        1.2056,
+        3.1133
+      ],
+      [
+        90,
+        4.2916,
+        5.8283
+      ]
+    ],
+    [
+      [
+        3,
+        0.3534,
+        0.8533
+      ],
+      [
+        28,
+        11.3244,
+        15.9383
+      ],
+      [
+        31,
+        2.7016,
+        4.6617
+      ],
+      [
+        48,
+        1.3096,
+        2.8333
+      ],
+      [
+        54,
+        3.8429,
+        7.2967
+      ],
+      [
+        77,
+        2.681,
+        4.8567
+      ],
+      [
+        84,
+        2.5038,
+        4.2567
+      ],
+      [
+        88,
+        1.3891,
+        3.0983
+      ],
+      [
+        92,
+        1.3921,
+        2.9783
+      ]
+    ],
+    [
+      [
+        16,
+        1.7414,
+        1.8967
+      ],
+      [
+        31,
+        5.4385,
+        5.8733
+      ],
+      [
+        41,
+        1.2003,
+        1.9783
+      ],
+      [
+        49,
+        2.1813,
+        2.6517
+      ],
+      [
+        52,
+        0.3527,
+        0.915
+      ],
+      [
+        62,
+        2.4443,
+        2.91
+      ],
+      [
+        64,
+        0.4322,
+        1.095
+      ],
+      [
+        77,
+        1.8154,
+        2.035
+      ],
+      [
+        80,
+        0.6253,
+        1.9333
+      ],
+      [
+        83,
+        1.1717,
+        1.5483
+      ],
+      [
+        84,
+        5.2408,
+        5.4683
+      ],
+      [
+        87,
+        0.7118,
+        1.0267
+      ]
+    ],
+    [
+      [
+        5,
+        3.7251,
+        6.285
+      ],
+      [
+        10,
+        3.565,
+        5.19
+      ],
+      [
+        11,
+        4.8748,
+        8.88
+      ],
+      [
+        19,
+        2.8568,
+        5.3383
+      ],
+      [
+        26,
+        1.0054,
+        3.245
+      ],
+      [
+        44,
+        4.8084,
+        6.5617
+      ],
+      [
+        56,
+        4.2585,
+        6.2967
+      ],
+      [
+        57,
+        8.097,
+        10.09
+      ],
+      [
+        93,
+        8.198,
+        10.1983
+      ]
+    ],
+    [
+      [
+        24,
+        0.9407,
+        1.9383
+      ],
+      [
+        49,
+        1.6638,
+        2.4283
+      ],
+      [
+        61,
+        2.3151,
+        3.1017
+      ],
+      [
+        63,
+        0.3635,
+        0.655
+      ],
+      [
+        78,
+        1.0126,
+        1.8467
+      ],
+      [
+        79,
+        0.4846,
+        1.4017
+      ],
+      [
+        83,
+        3.5205,
+        4.4017
+      ],
+      [
+        89,
+        2.7834,
+        3.5533
+      ]
+    ],
+    [
+      [
+        29,
+        15.1411,
+        13.24
+      ],
+      [
+        32,
+        6.6046,
+        7.75
+      ],
+      [
+        42,
+        10.1656,
+        10.3983
+      ],
+      [
+        45,
+        0.5804,
+        1.1933
+      ],
+      [
+        47,
+        1.7091,
+        2.6283
+      ],
+      [
+        60,
+        5.5567,
+        5.8667
+      ],
+      [
+        61,
+        1.2365,
+        2.6633
+      ],
+      [
+        67,
+        1.5431,
+        2.8533
+      ],
+      [
+        68,
+        8.0734,
+        7.9083
+      ],
+      [
+        76,
+        0.6454,
+        1.4633
+      ],
+      [
+        85,
+        1.6159,
+        2.985
+      ],
+      [
+        89,
+        0.5406,
+        1.3
+      ]
+    ],
+    [
+      [
+        12,
+        2.9303,
+        3.7867
+      ],
+      [
+        33,
+        1.9466,
+        2.27
+      ],
+      [
+        46,
+        2.1106,
+        3.875
+      ],
+      [
+        55,
+        0.3223,
+        0.7283
+      ],
+      [
+        58,
+        2.7706,
+        3.265
+      ],
+      [
+        66,
+        2.2633,
+        3.6933
+      ],
+      [
+        69,
+        2.6633,
+        3.77
+      ],
+      [
+        90,
+        3.2735,
+        5.045
+      ]
+    ],
+    [
+      [
+        38,
+        2.5563,
+        3.06
+      ],
+      [
+        45,
+        0.4269,
+        0.9833
+      ],
+      [
+        47,
+        1.1905,
+        1.83
+      ],
+      [
+        50,
+        2.0021,
+        3.0733
+      ],
+      [
+        61,
+        1.3072,
+        2.555
+      ],
+      [
+        67,
+        1.0245,
+        2.055
+      ],
+      [
+        74,
+        0.741,
+        1.8333
+      ],
+      [
+        85,
+        1.0973,
+        2.1867
+      ],
+      [
+        89,
+        0.7012,
+        1.4867
+      ]
+    ],
+    [
+      [
+        3,
+        2.5673,
+        3.6783
+      ],
+      [
+        16,
+        2.7848,
+        2.72
+      ],
+      [
+        31,
+        3.7897,
+        4.3533
+      ],
+      [
+        41,
+        2.2438,
+        2.8017
+      ],
+      [
+        48,
+        1.6929,
+        4.2567
+      ],
+      [
+        52,
+        0.8294,
+        1.0867
+      ],
+      [
+        62,
+        0.5521,
+        1.375
+      ],
+      [
+        64,
+        1.6352,
+        2.4017
+      ],
+      [
+        70,
+        2.9206,
+        4.535
+      ],
+      [
+        71,
+        1.183,
+        1.3283
+      ],
+      [
+        80,
+        1.1738,
+        1.9683
+      ],
+      [
+        84,
+        3.592,
+        3.9483
+      ],
+      [
+        88,
+        1.7505,
+        4.3267
+      ],
+      [
+        92,
+        1.5072,
+        3.6383
+      ]
+    ],
+    [
+      [
+        24,
+        0.4943,
+        1.0783
+      ],
+      [
+        29,
+        14.3168,
+        12.2333
+      ],
+      [
+        32,
+        5.7803,
+        6.7433
+      ],
+      [
+        42,
+        9.3413,
+        9.3917
+      ],
+      [
+        49,
+        2.2517,
+        2.9417
+      ],
+      [
+        60,
+        4.7324,
+        4.86
+      ],
+      [
+        61,
+        1.7063,
+        2.61
+      ],
+      [
+        63,
+        0.9513,
+        1.1683
+      ],
+      [
+        68,
+        7.2491,
+        6.9017
+      ],
+      [
+        73,
+        0.9944,
+        1.5533
+      ],
+      [
+        79,
+        0.6593,
+        1.43
+      ],
+      [
+        89,
+        2.1745,
+        3.0617
+      ]
+    ],
+    [
+      [
+        24,
+        1.2024,
+        2.86
+      ],
+      [
+        49,
+        1.7901,
+        2.5317
+      ],
+      [
+        61,
+        2.8479,
+        4.245
+      ],
+      [
+        63,
+        0.4897,
+        0.7583
+      ],
+      [
+        73,
+        0.5328,
+        1.1433
+      ],
+      [
+        78,
+        1.0972,
+        2.8783
+      ],
+      [
+        87,
+        3.3059,
+        3.8417
+      ]
+    ],
+    [
+      [
+        16,
+        2.3134,
+        3.13
+      ],
+      [
+        31,
+        6.0105,
+        7.1067
+      ],
+      [
+        41,
+        1.7723,
+        3.2117
+      ],
+      [
+        52,
+        0.3544,
+        1.255
+      ],
+      [
+        62,
+        3.0163,
+        4.1433
+      ],
+      [
+        64,
+        0.8765,
+        2.5083
+      ],
+      [
+        71,
+        0.7116,
+        1.7383
+      ],
+      [
+        77,
+        2.3874,
+        3.2683
+      ],
+      [
+        83,
+        1.7437,
+        2.7817
+      ],
+      [
+        84,
+        5.8128,
+        6.7017
+      ],
+      [
+        87,
+        1.2838,
+        2.26
+      ]
+    ],
+    [
+      [
+        8,
+        3.1269,
+        3.9667
+      ],
+      [
+        21,
+        3.1587,
+        5.2233
+      ],
+      [
+        34,
+        8.852,
+        9.5717
+      ],
+      [
+        39,
+        3.0976,
+        3.4317
+      ],
+      [
+        43,
+        1.9426,
+        3.9917
+      ],
+      [
+        46,
+        2.8489,
+        5.1983
+      ],
+      [
+        51,
+        1.3081,
+        1.7717
+      ],
+      [
+        53,
+        3.3333,
+        5.715
+      ],
+      [
+        59,
+        2.1031,
+        2.5267
+      ],
+      [
+        65,
+        4.3508,
+        6.0633
+      ],
+      [
+        82,
+        0.7502,
+        1.9067
+      ],
+      [
+        91,
+        3.1258,
+        4.925
+      ]
+    ],
+    [
+      [
+        8,
+        4.3753,
+        5.9317
+      ],
+      [
+        34,
+        8.4993,
+        9.41
+      ],
+      [
+        39,
+        4.346,
+        5.3967
+      ],
+      [
+        43,
+        1.5227,
+        3.75
+      ],
+      [
+        46,
+        2.429,
+        4.9567
+      ],
+      [
+        51,
+        2.5565,
+        3.7367
+      ],
+      [
+        59,
+        3.3514,
+        4.4917
+      ],
+      [
+        66,
+        2.9065,
+        5.45
+      ],
+      [
+        81,
+        1.5605,
+        3.6133
+      ],
+      [
+        90,
+        3.13,
+        6.5817
+      ],
+      [
+        91,
+        3.1251,
+        5.8067
+      ]
+    ],
+    [
+      [
+        16,
+        3.5539,
+        4.205
+      ],
+      [
+        41,
+        3.0218,
+        4.375
+      ],
+      [
+        49,
+        1.0558,
+        1.6217
+      ],
+      [
+        52,
+        4.4437,
+        4.8233
+      ],
+      [
+        63,
+        2.7602,
+        2.9917
+      ],
+      [
+        64,
+        2.8779,
+        4.1267
+      ],
+      [
+        71,
+        3.1357,
+        4.685
+      ],
+      [
+        73,
+        2.9195,
+        4.0817
+      ],
+      [
+        80,
+        4.7881,
+        5.705
+      ],
+      [
+        87,
+        2.6574,
+        3.535
+      ]
+    ],
+    [
+      [
+        2,
+        16.2836,
+        18.2117
+      ],
+      [
+        3,
+        3.4715,
+        4.53
+      ],
+      [
+        7,
+        17.5729,
+        17.9117
+      ],
+      [
+        17,
+        12.1358,
+        15.8817
+      ],
+      [
+        28,
+        13.3168,
+        16.4817
+      ],
+      [
+        31,
+        0.1934,
+        0.78
+      ],
+      [
+        39,
+        7.2488,
+        8.4383
+      ],
+      [
+        52,
+        1.6371,
+        1.8683
+      ],
+      [
+        59,
+        9.0629,
+        8.785
+      ],
+      [
+        62,
+        1.6997,
+        2.2417
+      ],
+      [
+        64,
+        2.4429,
+        3.1833
+      ],
+      [
+        70,
+        3.8249,
+        5.3867
+      ],
+      [
+        71,
+        1.9907,
+        2.11
+      ],
+      [
+        77,
+        1.6229,
+        2.0467
+      ],
+      [
+        80,
+        1.9815,
+        2.75
+      ],
+      [
+        88,
+        2.9947,
+        5.2683
+      ]
+    ],
+    [
+      [
+        38,
+        2.6655,
+        3.4983
+      ],
+      [
+        45,
+        1.2885,
+        2.0233
+      ],
+      [
+        47,
+        1.4891,
+        3.145
+      ],
+      [
+        50,
+        1.0092,
+        1.5
+      ],
+      [
+        61,
+        0.9047,
+        1.585
+      ],
+      [
+        67,
+        0.2891,
+        0.595
+      ],
+      [
+        74,
+        1.6027,
+        2.8733
+      ],
+      [
+        76,
+        1.0977,
+        2.0333
+      ],
+      [
+        89,
+        1.5628,
+        2.5267
+      ]
+    ],
+    [
+      [
+        4,
+        14.5613,
+        13.8517
+      ],
+      [
+        12,
+        3.4009,
+        3.5533
+      ],
+      [
+        27,
+        13.7755,
+        12.775
+      ],
+      [
+        33,
+        2.2731,
+        3.08
+      ],
+      [
+        37,
+        8.9908,
+        11.7933
+      ],
+      [
+        55,
+        4.0094,
+        4.67
+      ],
+      [
+        58,
+        3.0971,
+        4.075
+      ],
+      [
+        66,
+        3.8453,
+        4.5667
+      ],
+      [
+        69,
+        2.7517,
+        4.1383
+      ],
+      [
+        90,
+        3.7442,
+        4.8117
+      ]
+    ],
+    [
+      [
+        16,
+        1.337,
+        1.6867
+      ],
+      [
+        41,
+        0.7959,
+        1.7683
+      ],
+      [
+        49,
+        1.7819,
+        2.695
+      ],
+      [
+        52,
+        0.831,
+        2.065
+      ],
+      [
+        63,
+        3.4863,
+        4.065
+      ],
+      [
+        64,
+        0.2206,
+        0.5917
+      ],
+      [
+        71,
+        0.4784,
+        1.15
+      ],
+      [
+        79,
+        4.2113,
+        6.425
+      ],
+      [
+        80,
+        1.097,
+        3.065
+      ],
+      [
+        83,
+        0.7723,
+        1.5917
+      ]
+    ],
+    [
+      [
+        3,
+        0.8668,
+        1.8333
+      ],
+      [
+        20,
+        7.966,
+        11.28
+      ],
+      [
+        28,
+        11.2468,
+        15.1483
+      ],
+      [
+        31,
+        2.624,
+        3.8717
+      ],
+      [
+        35,
+        11.7473,
+        15.4017
+      ],
+      [
+        36,
+        5.0786,
+        8.1167
+      ],
+      [
+        48,
+        1.2878,
+        2.31
+      ],
+      [
+        54,
+        3.821,
+        6.7733
+      ],
+      [
+        62,
+        2.7701,
+        4.6567
+      ],
+      [
+        70,
+        1.2201,
+        2.69
+      ],
+      [
+        77,
+        2.6932,
+        4.4617
+      ],
+      [
+        84,
+        2.4263,
+        3.4667
+      ],
+      [
+        92,
+        1.3703,
+        2.455
+      ]
+    ],
+    [
+      [
+        24,
+        2.4248,
+        3.2017
+      ],
+      [
+        29,
+        14.8093,
+        12.5233
+      ],
+      [
+        32,
+        6.2728,
+        7.0333
+      ],
+      [
+        38,
+        3.0635,
+        3.7017
+      ],
+      [
+        42,
+        9.8338,
+        9.6817
+      ],
+      [
+        45,
+        0.569,
+        1.0367
+      ],
+      [
+        47,
+        1.6977,
+        2.4717
+      ],
+      [
+        50,
+        2.2063,
+        3.6933
+      ],
+      [
+        60,
+        5.2249,
+        5.15
+      ],
+      [
+        61,
+        0.6516,
+        1.7467
+      ],
+      [
+        67,
+        1.2287,
+        2.675
+      ],
+      [
+        68,
+        7.7416,
+        7.1917
+      ],
+      [
+        73,
+        2.9249,
+        3.6767
+      ],
+      [
+        74,
+        0.5472,
+        1.35
+      ],
+      [
+        76,
+        0.634,
+        1.3067
+      ],
+      [
+        78,
+        2.2413,
+        3.255
+      ],
+      [
+        85,
+        1.3015,
+        2.8067
+      ]
+    ],
+    [
+      [
+        11,
+        6.0446,
+        11.5717
+      ],
+      [
+        12,
+        4.9755,
+        7.6283
+      ],
+      [
+        14,
+        9.9009,
+        12.515
+      ],
+      [
+        19,
+        5.7878,
+        9.1083
+      ],
+      [
+        33,
+        5.2423,
+        8.03
+      ],
+      [
+        46,
+        3.34,
+        6.6583
+      ],
+      [
+        55,
+        4.2818,
+        6.9733
+      ],
+      [
+        66,
+        0.8721,
+        2.46
+      ],
+      [
+        69,
+        5.4825,
+        8.6967
+      ],
+      [
+        75,
+        4.4669,
+        7.6183
+      ],
+      [
+        82,
+        5.9126,
+        9.9183
+      ],
+      [
+        86,
+        6.5172,
+        9.86
+      ]
+    ],
+    [
+      [
+        8,
+        2.0943,
+        3.8367
+      ],
+      [
+        21,
+        2.2935,
+        4.335
+      ],
+      [
+        30,
+        3.9665,
+        6.94
+      ],
+      [
+        43,
+        4.2766,
+        7.7483
+      ],
+      [
+        51,
+        2.3362,
+        3.91
+      ],
+      [
+        53,
+        0.2392,
+        1.095
+      ],
+      [
+        59,
+        3.1312,
+        4.665
+      ],
+      [
+        65,
+        3.4984,
+        5.5183
+      ],
+      [
+        81,
+        3.6018,
+        6.03
+      ],
+      [
+        82,
+        3.9655,
+        6.92
+      ]
+    ],
+    [
+      [
+        3,
+        1.11,
+        2.5217
+      ],
+      [
+        35,
+        10.6232,
+        13.625
+      ],
+      [
+        36,
+        3.9545,
+        6.34
+      ],
+      [
+        48,
+        0.1857,
+        0.6183
+      ],
+      [
+        52,
+        2.1275,
+        4.0317
+      ],
+      [
+        54,
+        2.697,
+        4.8867
+      ],
+      [
+        62,
+        1.1683,
+        2.945
+      ],
+      [
+        70,
+        1.4634,
+        3.3783
+      ],
+      [
+        77,
+        1.5256,
+        3.64
+      ],
+      [
+        88,
+        0.2432,
+        0.6883
+      ]
+    ],
+    [
+      [
+        17,
+        6.4979,
+        8.1467
+      ],
+      [
+        19,
+        8.3347,
+        10.33
+      ],
+      [
+        26,
+        7.6724,
+        9.5967
+      ],
+      [
+        34,
+        0.8727,
+        1.3717
+      ],
+      [
+        40,
+        12.7128,
+        14.895
+      ],
+      [
+        56,
+        7.3038,
+        9.2633
+      ],
+      [
+        57,
+        2.1319,
+        3.0767
+      ],
+      [
+        72,
+        7.0527,
+        9.54
+      ]
+    ]
+  ]
+}
