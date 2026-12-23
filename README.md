@@ -4,7 +4,7 @@
 
 BMT317 Algoritmalar dönem projesi. Arayüz React ve Leaflet, API FastAPI, rota algoritmaları Python ile geliştirildi.
 
-[Proje teslim raporu (PDF)](output/pdf/SarjRota-Ankara-BMT317-Teslim-Raporu.pdf) · [Ankara veri seti](data/ankara.json) · [Deney sonuçları](data/benchmark.json)
+[Proje teslim raporu (PDF)](output/pdf/SarjRota-Ankara-BMT317-Teslim-Raporu.pdf) · [Proje teslim raporu (Word)](output/docx/SarjRota-Ankara-BMT317-Teslim-Raporu.docx) · [Ankara veri seti](data/ankara.json) · [Deney sonuçları](data/benchmark.json)
 
 ## Uygulamada neler var?
 
