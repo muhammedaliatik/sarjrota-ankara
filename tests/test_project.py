@@ -53,6 +53,24 @@ class AlgorithmTests(unittest.TestCase):
             self.assertFalse(algorithm(sample, 1, 0, Vehicle()).possible)
             self.assertTrue(algorithm(sample, 0, 0, Vehicle()).possible)
 
+    def test_both_planners_keep_the_arrival_reserve_after_the_final_leg(self):
+        sample = graph([0, 60, 0], [[(1, 3), (2, 5)], [(2, 4)], []])
+        vehicle = Vehicle(capacity=10, consumption=100, initial_percent=50, minimum_arrival_percent=10)
+        for algorithm in (greedy, dynamic_programming):
+            route = algorithm(sample, 0, 2, vehicle)
+            self.assertTrue(route.possible)
+            self.assertAlmostEqual(route.charge_minutes, 3)
+            self.assertEqual(route.actions[-1].battery_after, 10)
+
+    def test_destination_charger_cannot_be_used_to_meet_the_arrival_reserve(self):
+        sample = graph([0, 60], [[(1, 5)], []])
+        vehicle = Vehicle(capacity=10, consumption=100, initial_percent=50, minimum_arrival_percent=5)
+        for algorithm in (greedy, dynamic_programming):
+            self.assertFalse(algorithm(sample, 0, 1, vehicle).possible)
+
+    def test_coarse_battery_buckets_round_the_arrival_reserve_up(self):
+        self.assertEqual(Vehicle(buckets=50, minimum_arrival_percent=5).arrival_reserve, 3)
+
     def test_synthetic_graph_is_seeded_and_scales(self):
         first = synthetic_graph(100)
         self.assertEqual(first, synthetic_graph(100))
@@ -68,6 +86,9 @@ class AlgorithmTests(unittest.TestCase):
         result = plan_on_graph(ankara, RouteRequest())
         self.assertAlmostEqual(result['shortest']['astar']['km'], result['shortest']['dijkstra']['km'])
         self.assertTrue(result['plans']['dp']['possible'])
+        self.assertEqual(result['minimum_arrival_percent'], 5)
+        self.assertGreaterEqual(result['plans']['dp']['arrival_percent'], 5)
+        self.assertGreaterEqual(result['plans']['greedy']['arrival_percent'], 5)
         self.assertLessEqual(result['plans']['dp']['charge_minutes'], result['plans']['greedy']['charge_minutes'])
         self.assertEqual(result['plans']['dp']['visits'][-1]['id'], RouteRequest().end)
 

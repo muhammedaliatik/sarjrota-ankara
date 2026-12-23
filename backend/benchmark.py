@@ -8,7 +8,7 @@ from datetime import date
 from statistics import median
 from time import perf_counter_ns
 
-from .algorithms import Vehicle, a_star, dijkstra, dynamic_programming, greedy
+from .algorithms import DEFAULT_ARRIVAL_RESERVE, Vehicle, a_star, dijkstra, dynamic_programming, greedy
 from .graph import Edge, Graph, Point, air_km
 from .sources import DATA
 
@@ -16,6 +16,7 @@ from .sources import DATA
 SIZES = (100, 1_000, 5_000, 10_000, 50_000)
 LEVELS = (5, 12, 30)
 SEED = 317
+BATTERY_BUCKETS = 50
 
 
 def synthetic_graph(size, seed=SEED):
@@ -70,8 +71,11 @@ def measure(operation, repeat):
                    'peak_kib': round(peak / 1024, 2), 'expanded': value.expanded}
 
 
-def run(sizes=SIZES, levels=LEVELS, repeat=3):
+def run(sizes=SIZES, levels=LEVELS, repeat=3, minimum_arrival_percent=DEFAULT_ARRIVAL_RESERVE):
+    settings = Vehicle(buckets=BATTERY_BUCKETS, minimum_arrival_percent=minimum_arrival_percent)
     report = {'seed': SEED, 'repetitions': repeat, 'date': date.today().isoformat(), 'python': platform.python_version(),
+              'minimum_arrival_percent': minimum_arrival_percent,
+              'effective_arrival_percent': settings.arrival_reserve * 100 // BATTERY_BUCKETS,
               'system': f'{platform.system()} {platform.machine()}', 'rows': [], 'paths': []}
     for size in sizes:
         graph = synthetic_graph(size)
@@ -82,7 +86,7 @@ def run(sizes=SIZES, levels=LEVELS, repeat=3):
             row[name] = {**stats, 'km': result.km}
         report['paths'].append(row)
         for level in levels:
-            vehicle = Vehicle(initial_percent=level, buckets=50)
+            vehicle = Vehicle(initial_percent=level, buckets=BATTERY_BUCKETS, minimum_arrival_percent=minimum_arrival_percent)
             row = {'nodes': size, 'initial_percent': level}
             for name, algorithm in [('greedy', greedy), ('dp', dynamic_programming)]:
                 result, stats = measure(lambda: algorithm(graph, 0, end, vehicle), repeat)
@@ -101,6 +105,8 @@ def main():
     parser.add_argument('--sizes', type=int, nargs='+', choices=SIZES, default=SIZES)
     parser.add_argument('--levels', type=int, nargs='+', choices=LEVELS, default=LEVELS)
     parser.add_argument('--repeat', type=int, default=3, choices=range(1, 11))
+    parser.add_argument('--arrival-reserve', type=int, default=DEFAULT_ARRIVAL_RESERVE, choices=range(101),
+                        metavar='0-100', help='Hedefte bırakılacak en düşük batarya yüzdesi.')
     parser.add_argument('--save', action='store_true', help='Raporu data/benchmark.json dosyasına yaz.')
     parser.add_argument('--graph', type=int, choices=SIZES, help='Bu boyuttaki test grafını JSON olarak yazdır.')
     args = parser.parse_args()
@@ -108,7 +114,7 @@ def main():
         graph = synthetic_graph(args.graph)
         result = {'seed': SEED, 'start': 0, 'goal': args.graph - 1, **asdict(graph)}
     else:
-        result = run(args.sizes, args.levels, args.repeat)
+        result = run(args.sizes, args.levels, args.repeat, args.arrival_reserve)
     output = json.dumps(result, ensure_ascii=False, indent=2) + '\n'
     if args.save:
         filename = f'synthetic-{args.graph}.json' if args.graph else 'benchmark.json'

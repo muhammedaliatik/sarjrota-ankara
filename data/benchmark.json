@@ -3,60 +3,62 @@
   "repetitions": 3,
   "date": "2026-12-14",
   "python": "3.12.10",
+  "minimum_arrival_percent": 5,
+  "effective_arrival_percent": 6,
   "system": "Windows AMD64",
   "rows": [
     {
       "nodes": 100,
       "initial_percent": 5,
       "greedy": {
-        "time_ms": 0.3047,
+        "time_ms": 0.1698,
         "samples_ms": [
-          0.4273,
-          0.3047,
-          0.2796
-        ],
-        "peak_kib": 12.19,
-        "expanded": 13,
-        "charge_minutes": 6.6
-      },
-      "dp": {
-        "time_ms": 2.3037,
-        "samples_ms": [
-          3.1262,
-          2.2278,
-          2.3037
-        ],
-        "peak_kib": 138.1,
-        "expanded": 667,
-        "charge_minutes": 6.6
-      },
-      "gap_minutes": 0.0,
-      "gap_percent": 0.0
-    },
-    {
-      "nodes": 100,
-      "initial_percent": 12,
-      "greedy": {
-        "time_ms": 0.2648,
-        "samples_ms": [
-          0.3206,
-          0.2575,
-          0.2648
+          0.2242,
+          0.1698,
+          0.163
         ],
         "peak_kib": 12.19,
         "expanded": 13,
         "charge_minutes": null
       },
       "dp": {
-        "time_ms": 1.4204,
+        "time_ms": 1.7574,
         "samples_ms": [
-          1.7366,
-          1.4204,
-          1.1435
+          1.8628,
+          1.7353,
+          1.7574
         ],
-        "peak_kib": 78.22,
-        "expanded": 571,
-        "charge_minutes": 4.2
+        "peak_kib": 186.92,
+        "expanded": 941,
+        "charge_minutes": 8.4
+      },
+      "gap_minutes": null,
+      "gap_percent": null
+    },
+    {
+      "nodes": 100,
+      "initial_percent": 12,
+      "greedy": {
+        "time_ms": 0.1682,
+        "samples_ms": [
+          0.1949,
+          0.1682,
+          0.1634
+        ],
+        "peak_kib": 12.19,
+        "expanded": 13,
+        "charge_minutes": null
+      },
+      "dp": {
+        "time_ms": 1.548,
+        "samples_ms": [
+          1.5401,
+          1.548,
+          1.6914
+        ],
+        "peak_kib": 168.75,
+        "expanded": 848,
+        "charge_minutes": 6.0
       },
       "gap_minutes": null,
       "gap_percent": null
@@ -65,166 +67,166 @@
       "nodes": 100,
       "initial_percent": 30,
       "greedy": {
-        "time_ms": 0.1831,
+        "time_ms": 0.1654,
         "samples_ms": [
-          0.2424,
-          0.1831,
-          0.1654
+          0.1866,
+          0.1654,
+          0.1625
         ],
         "peak_kib": 12.19,
         "expanded": 13,
-        "charge_minutes": 0
+        "charge_minutes": null
       },
       "dp": {
-        "time_ms": 0.2942,
+        "time_ms": 0.3788,
         "samples_ms": [
-          0.3108,
-          0.2942,
-          0.2639
+          0.3827,
+          0.3788,
+          0.3753
         ],
-        "peak_kib": 20.89,
-        "expanded": 100,
-        "charge_minutes": 0
+        "peak_kib": 33.04,
+        "expanded": 189,
+        "charge_minutes": 0.6
       },
-      "gap_minutes": 0,
+      "gap_minutes": null,
       "gap_percent": null
     },
     {
       "nodes": 1000,
       "initial_percent": 5,
       "greedy": {
-        "time_ms": 1.3737,
+        "time_ms": 1.7864,
         "samples_ms": [
-          1.8539,
-          1.3737,
-          1.2171
+          1.7886,
+          1.7864,
+          1.3985
         ],
         "peak_kib": 238.68,
         "expanded": 13,
-        "charge_minutes": 7.68
+        "charge_minutes": null
       },
       "dp": {
-        "time_ms": 19.9103,
+        "time_ms": 37.5399,
         "samples_ms": [
-          19.9103,
-          19.2156,
-          25.7289
+          29.0891,
+          37.5399,
+          43.2874
         ],
-        "peak_kib": 2246.66,
-        "expanded": 6654,
-        "charge_minutes": 6.6
+        "peak_kib": 2803.33,
+        "expanded": 9438,
+        "charge_minutes": 8.4
+      },
+      "gap_minutes": null,
+      "gap_percent": null
+    },
+    {
+      "nodes": 1000,
+      "initial_percent": 12,
+      "greedy": {
+        "time_ms": 1.5345,
+        "samples_ms": [
+          6.9572,
+          1.5345,
+          1.3289
+        ],
+        "peak_kib": 238.68,
+        "expanded": 13,
+        "charge_minutes": null
+      },
+      "dp": {
+        "time_ms": 22.6466,
+        "samples_ms": [
+          22.6466,
+          22.1546,
+          28.6296
+        ],
+        "peak_kib": 2626.91,
+        "expanded": 8553,
+        "charge_minutes": 6.0
+      },
+      "gap_minutes": null,
+      "gap_percent": null
+    },
+    {
+      "nodes": 1000,
+      "initial_percent": 30,
+      "greedy": {
+        "time_ms": 1.6734,
+        "samples_ms": [
+          1.6734,
+          1.7607,
+          1.425
+        ],
+        "peak_kib": 238.68,
+        "expanded": 13,
+        "charge_minutes": null
+      },
+      "dp": {
+        "time_ms": 5.3429,
+        "samples_ms": [
+          5.3429,
+          6.0185,
+          5.2788
+        ],
+        "peak_kib": 855.95,
+        "expanded": 1905,
+        "charge_minutes": 0.6
+      },
+      "gap_minutes": null,
+      "gap_percent": null
+    },
+    {
+      "nodes": 5000,
+      "initial_percent": 5,
+      "greedy": {
+        "time_ms": 8.7196,
+        "samples_ms": [
+          10.17,
+          8.7196,
+          8.1511
+        ],
+        "peak_kib": 1620.15,
+        "expanded": 13,
+        "charge_minutes": 9.48
+      },
+      "dp": {
+        "time_ms": 236.3432,
+        "samples_ms": [
+          236.3432,
+          259.0075,
+          228.0992
+        ],
+        "peak_kib": 17349.18,
+        "expanded": 47979,
+        "charge_minutes": 8.4
       },
       "gap_minutes": 1.08,
-      "gap_percent": 16.3636
-    },
-    {
-      "nodes": 1000,
-      "initial_percent": 12,
-      "greedy": {
-        "time_ms": 1.2299,
-        "samples_ms": [
-          1.4426,
-          1.2299,
-          1.1541
-        ],
-        "peak_kib": 238.68,
-        "expanded": 13,
-        "charge_minutes": null
-      },
-      "dp": {
-        "time_ms": 15.3978,
-        "samples_ms": [
-          15.3978,
-          19.6793,
-          15.0617
-        ],
-        "peak_kib": 2067.8,
-        "expanded": 5750,
-        "charge_minutes": 4.2
-      },
-      "gap_minutes": null,
-      "gap_percent": null
-    },
-    {
-      "nodes": 1000,
-      "initial_percent": 30,
-      "greedy": {
-        "time_ms": 1.2276,
-        "samples_ms": [
-          1.3619,
-          1.2276,
-          1.1809
-        ],
-        "peak_kib": 238.68,
-        "expanded": 13,
-        "charge_minutes": 0
-      },
-      "dp": {
-        "time_ms": 3.3526,
-        "samples_ms": [
-          3.5483,
-          3.2964,
-          3.3526
-        ],
-        "peak_kib": 656.72,
-        "expanded": 1000,
-        "charge_minutes": 0
-      },
-      "gap_minutes": 0,
-      "gap_percent": null
-    },
-    {
-      "nodes": 5000,
-      "initial_percent": 5,
-      "greedy": {
-        "time_ms": 7.3842,
-        "samples_ms": [
-          8.0881,
-          7.3365,
-          7.3842
-        ],
-        "peak_kib": 1620.15,
-        "expanded": 13,
-        "charge_minutes": 6.6
-      },
-      "dp": {
-        "time_ms": 203.2001,
-        "samples_ms": [
-          171.57,
-          304.8516,
-          203.2001
-        ],
-        "peak_kib": 11925.34,
-        "expanded": 33858,
-        "charge_minutes": 6.6
-      },
-      "gap_minutes": 0.0,
-      "gap_percent": 0.0
+      "gap_percent": 12.8571
     },
     {
       "nodes": 5000,
       "initial_percent": 12,
       "greedy": {
-        "time_ms": 10.7278,
+        "time_ms": 8.5973,
         "samples_ms": [
-          11.6026,
-          10.7278,
-          10.009
+          9.7292,
+          8.5384,
+          8.5973
         ],
-        "peak_kib": 1620.15,
+        "peak_kib": 1621.54,
         "expanded": 7,
         "charge_minutes": null
       },
       "dp": {
-        "time_ms": 174.265,
+        "time_ms": 204.7898,
         "samples_ms": [
-          171.7396,
-          174.265,
-          200.7886
+          200.3139,
+          205.4072,
+          204.7898
         ],
-        "peak_kib": 10987.77,
-        "expanded": 29176,
-        "charge_minutes": 4.2
+        "peak_kib": 17078.03,
+        "expanded": 43363,
+        "charge_minutes": 6.0
       },
       "gap_minutes": null,
       "gap_percent": null
@@ -233,54 +235,54 @@
       "nodes": 5000,
       "initial_percent": 30,
       "greedy": {
-        "time_ms": 10.6458,
+        "time_ms": 10.2259,
         "samples_ms": [
-          10.6458,
-          19.7956,
-          8.7445
+          10.2259,
+          14.9713,
+          8.9406
         ],
         "peak_kib": 1620.15,
         "expanded": 13,
-        "charge_minutes": 0
+        "charge_minutes": 0.96
       },
       "dp": {
-        "time_ms": 31.6086,
+        "time_ms": 43.2244,
         "samples_ms": [
-          27.0581,
-          38.5827,
-          31.6086
+          46.2485,
+          37.5012,
+          43.2244
         ],
-        "peak_kib": 3835.96,
-        "expanded": 5000,
-        "charge_minutes": 0
+        "peak_kib": 5413.62,
+        "expanded": 9591,
+        "charge_minutes": 0.6
       },
-      "gap_minutes": 0,
-      "gap_percent": null
+      "gap_minutes": 0.36,
+      "gap_percent": 60.0
     },
     {
       "nodes": 10000,
       "initial_percent": 5,
       "greedy": {
-        "time_ms": 34.9626,
+        "time_ms": 22.3283,
         "samples_ms": [
-          40.213,
-          19.776,
-          34.9626
+          36.7066,
+          22.3283,
+          21.7757
         ],
-        "peak_kib": 3367.13,
+        "peak_kib": 3478.89,
         "expanded": 3,
         "charge_minutes": null
       },
       "dp": {
-        "time_ms": 418.5488,
+        "time_ms": 594.9623,
         "samples_ms": [
-          436.3213,
-          418.5488,
-          404.3467
+          618.5,
+          588.7088,
+          594.9623
         ],
-        "peak_kib": 24220.12,
-        "expanded": 67969,
-        "charge_minutes": 6.6
+        "peak_kib": 35040.88,
+        "expanded": 96272,
+        "charge_minutes": 8.4
       },
       "gap_minutes": null,
       "gap_percent": null
@@ -289,26 +291,26 @@
       "nodes": 10000,
       "initial_percent": 12,
       "greedy": {
-        "time_ms": 18.4957,
+        "time_ms": 23.5208,
         "samples_ms": [
-          18.4957,
-          17.7402,
-          30.7984
+          23.5208,
+          22.1741,
+          24.0492
         ],
-        "peak_kib": 3367.13,
+        "peak_kib": 3478.89,
         "expanded": 13,
         "charge_minutes": null
       },
       "dp": {
-        "time_ms": 298.0079,
+        "time_ms": 505.8564,
         "samples_ms": [
-          358.3708,
-          298.0079,
-          295.0982
+          520.7577,
+          505.8564,
+          500.558
         ],
-        "peak_kib": 22356.04,
-        "expanded": 58484,
-        "charge_minutes": 4.2
+        "peak_kib": 34318.07,
+        "expanded": 86938,
+        "charge_minutes": 6.0
       },
       "gap_minutes": null,
       "gap_percent": null
@@ -317,113 +319,113 @@
       "nodes": 10000,
       "initial_percent": 30,
       "greedy": {
-        "time_ms": 24.404,
+        "time_ms": 21.6025,
         "samples_ms": [
-          24.404,
-          15.8263,
-          24.5746
+          20.5616,
+          29.6312,
+          21.6025
         ],
-        "peak_kib": 3367.13,
+        "peak_kib": 3369.51,
         "expanded": 13,
-        "charge_minutes": 0
+        "charge_minutes": null
       },
       "dp": {
-        "time_ms": 60.0677,
+        "time_ms": 106.1283,
         "samples_ms": [
-          53.8253,
-          60.0677,
-          68.9827
+          106.1283,
+          103.8383,
+          115.1085
         ],
-        "peak_kib": 7783.77,
-        "expanded": 10000,
-        "charge_minutes": 0
+        "peak_kib": 11325.15,
+        "expanded": 19218,
+        "charge_minutes": 0.6
       },
-      "gap_minutes": 0,
+      "gap_minutes": null,
       "gap_percent": null
     },
     {
       "nodes": 50000,
       "initial_percent": 5,
       "greedy": {
-        "time_ms": 134.0996,
+        "time_ms": 197.4864,
         "samples_ms": [
-          140.9776,
-          108.8704,
-          134.0996
+          197.4864,
+          131.7711,
+          218.382
         ],
         "peak_kib": 19511.56,
         "expanded": 13,
-        "charge_minutes": 15.84
+        "charge_minutes": 20.16
       },
       "dp": {
-        "time_ms": 2902.493,
+        "time_ms": 4553.4729,
         "samples_ms": [
-          2662.4151,
-          2902.493,
-          3519.6469
+          4553.4729,
+          4571.9006,
+          4523.8202
         ],
-        "peak_kib": 141220.11,
-        "expanded": 337883,
-        "charge_minutes": 6.6
+        "peak_kib": 165270.3,
+        "expanded": 478941,
+        "charge_minutes": 8.4
       },
-      "gap_minutes": 9.24,
+      "gap_minutes": 11.76,
       "gap_percent": 140.0
     },
     {
       "nodes": 50000,
       "initial_percent": 12,
       "greedy": {
-        "time_ms": 148.9806,
+        "time_ms": 154.1608,
         "samples_ms": [
-          146.6099,
-          148.9806,
-          172.3502
+          154.1608,
+          184.5196,
+          139.282
         ],
         "peak_kib": 19511.56,
         "expanded": 13,
-        "charge_minutes": 5.039999999999999
+        "charge_minutes": 6.84
       },
       "dp": {
-        "time_ms": 2467.9624,
+        "time_ms": 4109.9528,
         "samples_ms": [
-          2457.93,
-          3270.9271,
-          2467.9624
+          4767.8975,
+          3919.6546,
+          4109.9528
         ],
-        "peak_kib": 106818.85,
-        "expanded": 291209,
-        "charge_minutes": 4.2
+        "peak_kib": 156255.18,
+        "expanded": 433134,
+        "charge_minutes": 6.0
       },
       "gap_minutes": 0.84,
-      "gap_percent": 20.0
+      "gap_percent": 14.0
     },
     {
       "nodes": 50000,
       "initial_percent": 30,
       "greedy": {
-        "time_ms": 108.5556,
+        "time_ms": 150.096,
         "samples_ms": [
-          106.6537,
-          134.4519,
-          108.5556
+          129.4424,
+          150.8525,
+          150.096
         ],
-        "peak_kib": 19511.56,
+        "peak_kib": 19399.8,
         "expanded": 13,
-        "charge_minutes": 0
+        "charge_minutes": 1.44
       },
       "dp": {
-        "time_ms": 463.2401,
+        "time_ms": 735.3715,
         "samples_ms": [
-          461.5119,
-          463.2401,
-          496.0882
+          688.5348,
+          735.3715,
+          780.2487
         ],
-        "peak_kib": 38697.61,
-        "expanded": 50000,
-        "charge_minutes": 0
+        "peak_kib": 55122.46,
+        "expanded": 95817,
+        "charge_minutes": 0.6
       },
-      "gap_minutes": 0,
-      "gap_percent": null
+      "gap_minutes": 0.84,
+      "gap_percent": 140.0
     }
   ],
   "paths": [
@@ -431,22 +433,22 @@
       "nodes": 100,
       "edges": 265,
       "dijkstra": {
-        "time_ms": 0.1433,
+        "time_ms": 0.0755,
         "samples_ms": [
-          0.1885,
-          0.1433,
-          0.1397
+          0.0904,
+          0.0718,
+          0.0755
         ],
         "peak_kib": 11.72,
         "expanded": 100,
         "km": 54.236171354717854
       },
       "astar": {
-        "time_ms": 0.8171,
+        "time_ms": 0.3483,
         "samples_ms": [
-          0.9235,
-          0.8171,
-          0.7826
+          0.3483,
+          0.343,
+          0.3622
         ],
         "peak_kib": 12.5,
         "expanded": 93,
@@ -457,22 +459,22 @@
       "nodes": 1000,
       "edges": 2890,
       "dijkstra": {
-        "time_ms": 1.7334,
+        "time_ms": 0.931,
         "samples_ms": [
-          1.7675,
-          1.7334,
-          1.1199
+          0.9486,
+          0.931,
+          0.7894
         ],
         "peak_kib": 109.66,
         "expanded": 1000,
         "km": 53.125827986592704
       },
       "astar": {
-        "time_ms": 4.3943,
+        "time_ms": 3.9907,
         "samples_ms": [
-          4.3943,
-          4.4368,
-          4.0088
+          4.0337,
+          3.6429,
+          3.9907
         ],
         "peak_kib": 114.04,
         "expanded": 782,
@@ -483,22 +485,22 @@
       "nodes": 5000,
       "edges": 14557,
       "dijkstra": {
-        "time_ms": 5.46,
+        "time_ms": 5.524,
         "samples_ms": [
-          5.6607,
-          5.46,
-          5.3815
+          5.0453,
+          5.524,
+          5.6934
         ],
         "peak_kib": 451.7,
         "expanded": 5000,
         "km": 52.87124229253945
       },
       "astar": {
-        "time_ms": 21.1355,
+        "time_ms": 20.9438,
         "samples_ms": [
-          21.6164,
-          20.9048,
-          21.1355
+          21.6979,
+          20.7649,
+          20.9438
         ],
         "peak_kib": 469.1,
         "expanded": 3505,
@@ -509,22 +511,22 @@
       "nodes": 10000,
       "edges": 29140,
       "dijkstra": {
-        "time_ms": 15.9,
+        "time_ms": 18.8278,
         "samples_ms": [
-          15.4287,
-          15.9,
-          15.9831
+          16.9794,
+          18.8278,
+          18.9327
         ],
         "peak_kib": 906.78,
         "expanded": 10000,
         "km": 52.81479097834973
       },
       "astar": {
-        "time_ms": 51.5115,
+        "time_ms": 49.4473,
         "samples_ms": [
-          51.5115,
-          49.6232,
-          54.2694
+          49.4473,
+          51.1691,
+          49.3695
         ],
         "peak_kib": 960.52,
         "expanded": 6758,
@@ -535,22 +537,22 @@
       "nodes": 50000,
       "edges": 145807,
       "dijkstra": {
-        "time_ms": 83.1326,
+        "time_ms": 93.0612,
         "samples_ms": [
-          82.997,
-          85.6391,
-          83.1326
+          93.0132,
+          94.2444,
+          93.0612
         ],
         "peak_kib": 8083.07,
         "expanded": 50000,
         "km": 52.7501526329718
       },
       "astar": {
-        "time_ms": 235.4665,
+        "time_ms": 266.4099,
         "samples_ms": [
-          235.4665,
-          227.2973,
-          237.9667
+          301.1141,
+          266.4099,
+          264.1261
         ],
         "peak_kib": 4682.34,
         "expanded": 33097,

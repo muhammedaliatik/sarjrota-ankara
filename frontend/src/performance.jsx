@@ -17,9 +17,10 @@ function Chart({ title, icon: Icon, unit, rows, getValues }) {
   </section>;
 }
 
-function exportCsv(rows) {
-  const columns = ['düğüm', 'başlangıç_yüzde', 'greedy_ms', 'dp_ms', 'greedy_kib', 'dp_kib', 'greedy_şarj_dk', 'dp_şarj_dk', 'fark_dk', 'fark_yüzde'];
-  const data = rows.map(row => [row.nodes, row.initial_percent, row.greedy.time_ms, row.dp.time_ms,
+function exportCsv(report) {
+  const columns = ['düğüm', 'başlangıç_yüzde', 'hedef_varış_yüzde', 'uygulanan_varış_yüzde', 'greedy_ms', 'dp_ms', 'greedy_kib', 'dp_kib', 'greedy_şarj_dk', 'dp_şarj_dk', 'fark_dk', 'fark_yüzde'];
+  const data = report.rows.map(row => [row.nodes, row.initial_percent, report.minimum_arrival_percent ?? 0,
+    report.effective_arrival_percent ?? 0, row.greedy.time_ms, row.dp.time_ms,
     row.greedy.peak_kib, row.dp.peak_kib, row.greedy.charge_minutes, row.dp.charge_minutes, row.gap_minutes, row.gap_percent]);
   const url = URL.createObjectURL(new Blob(['\ufeff' + [columns, ...data].map(line => line.join(';')).join('\r\n')], { type: 'text/csv;charset=utf-8' }));
   const link = document.createElement('a');
@@ -44,11 +45,11 @@ export default function Analysis() {
   const rows = report?.rows.filter(row => row.initial_percent === level) ?? [];
   return <>
     <div className="page-heading"><div><h1>Performans analizi</h1><p>Sentetik yol ağlarında algoritmaların süre, bellek ve çözüm kalitesi.</p></div>
-      <button className="secondary-button" type="button" disabled={!report} onClick={() => exportCsv(report.rows)}><Download size={16} /> CSV indir</button></div>
+      <button className="secondary-button" type="button" disabled={!report} onClick={() => exportCsv(report)}><Download size={16} /> CSV indir</button></div>
     {error && <p className="form-error" role="alert">{error}</p>}
     {!report && !error && <p role="status">Ölçümler yükleniyor…</p>}
     {report && <>
-      <div className="analysis-filters card"><div className="card-heading"><div className="square-icon"><BarChart3 size={19} /></div><div><h2>Şarj planı deneyi</h2><p>100–50.000 düğüm · {report.repetitions} tekrar · %2 batarya adımı</p></div></div>
+      <div className="analysis-filters card"><div className="card-heading"><div className="square-icon"><BarChart3 size={19} /></div><div><h2>Şarj planı deneyi</h2><p>100–50.000 düğüm · {report.repetitions} tekrar · %2 batarya adımı</p><p>Varış hedefi %{report.minimum_arrival_percent ?? 0} · Uygulanan eşik %{report.effective_arrival_percent ?? 0}</p></div></div>
         <div className="analysis-switch"><span>Başlangıç şarjı</span><div className="segmented">{[5, 12, 30].map(choice => <button type="button" key={choice} aria-pressed={level === choice} onClick={() => setLevel(choice)}>%{choice}</button>)}</div></div></div>
       <div className="chart-legend"><span><i className="color-greedy" />Açgözlü</span><span><i className="color-dp" />Dinamik Programlama</span></div>
       <div className="charts">

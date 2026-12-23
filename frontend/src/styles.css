@@ -156,6 +156,14 @@ h3 { font-size: 16px; letter-spacing: -.015em; }
 .charge-control input::-webkit-slider-thumb { appearance: none; width: 14px; height: 14px; border: 2px solid #fff; border-radius: 50%; background: #257251; box-shadow: 0 0 0 1px #257251; }
 .charge-control input::-moz-range-thumb { width: 12px; height: 12px; border: 2px solid #fff; border-radius: 50%; background: #257251; box-shadow: 0 0 0 1px #257251; }
 .range-labels { grid-column: span 2; display: flex; justify-content: space-between; color: #66796e; font-size: 10px; }
+.arrival-control { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px;
+  border: 1px solid #dce9db; border-radius: 9px; background: #f1f8ef; }
+.arrival-control label { display: flex; align-items: center; gap: 5px; color: #214b36; font-size: 12px; font-weight: 720; }
+.arrival-control label svg { color: var(--green); flex-shrink: 0; }
+.arrival-control small { display: block; margin-top: 3px; color: var(--muted); font-size: 10px; }
+.arrival-control-value { display: flex; align-items: center; gap: 4px; padding: 4px 6px; border: 1px solid #d6e5d5;
+  border-radius: 7px; background: #fff; color: #246344; font-size: 12px; font-weight: 750; }
+.arrival-control-value input { width: 44px; padding: 0; border: 0; background: transparent; color: inherit; }
 .vehicle-row { display: grid; grid-template-columns: .88fr 1.12fr; gap: 10px; }
 .number-field input { min-width: 0; width: 100%; padding: 0; outline-offset: 0; border: none; color: var(--text); background: transparent; font-size: 13px; }
 .number-field small { flex: 0 0 auto; color: #64776a; font-size: 10px; font-weight: 550; }
@@ -230,6 +238,7 @@ h3 { font-size: 16px; letter-spacing: -.015em; }
 .metric > div > span { display: block; color: var(--muted); font-size: 11px; font-weight: 630; }
 .metric strong { display: block; margin-top: 2px; font-size: 21px; letter-spacing: -.035em; line-height: 1.18; }
 .metric strong small { color: var(--muted); font-size: 11px; font-weight: 640; }
+.metric-note { display: block; margin-top: 2px; color: var(--muted); font-size: 10px; }
 .details-card { padding: 17px; min-width: 0; }
 .route-reveal > .details-card, .comparison-grid, .analysis-table { margin-top: 15px; }
 .route-reveal .metric { animation: slide-in 320ms ease both; }

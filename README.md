@@ -4,7 +4,7 @@
 
 BMT317 Algoritmalar dönem projesi. Arayüz React ve Leaflet, API FastAPI, rota algoritmaları Python ile geliştirildi.
 
-[Proje raporu (PDF)](output/pdf/SarjRota-BMT317-Rapor.pdf) · [Ankara veri seti](data/ankara.json) · [Deney sonuçları](data/benchmark.json)
+[Proje teslim raporu (PDF)](output/pdf/SarjRota-Ankara-BMT317-Teslim-Raporu.pdf) · [Ankara veri seti](data/ankara.json) · [Deney sonuçları](data/benchmark.json)
 
 ## Uygulamada neler var?
 
@@ -51,7 +51,7 @@ Geliştirme sırasında FastAPI’yi açık tutup başka bir terminalde `npm --p
 | Şarj durakları | Açgözlü yöntem | Varışa doğru ilerleyen hızlı bir durak planı |
 | Şarj süresi optimizasyonu | Dinamik programlama | Konum ve ayrık batarya seviyesi durumlarıyla toplam şarj süresini en aza indiren plan |
 
-Yol grafının kenarları OSRM sürüş mesafesini ve süresini taşır. Planlayıcı araç tüketimini sabit kabul eder, şarj gücünü araç ve istasyon sınırlarına göre belirler. Dinamik programlama sonucu seçilen graf ve batarya adımı için optimaldir. Canlı soket doluluğu, şarj eğrisi ve değişken sürüş koşulları modelin kapsamı dışındadır.
+Yol grafının kenarları OSRM sürüş mesafesini ve süresini taşır. Planlayıcı araç tüketimini sabit kabul eder, şarj gücünü araç ve istasyon sınırlarına göre belirler. Açgözlü yöntem ve dinamik programlama, varışta kullanıcı tarafından seçilen minimum batarya seviyesini korur. Varsayılan hedef %5’tir. Dinamik programlama sonucu seçilen graf ve batarya adımı için optimaldir. Canlı soket doluluğu, şarj eğrisi ve değişken sürüş koşulları modelin kapsamı dışındadır.
 
 ## Ankara verisi ve canlı katalog
 
@@ -75,7 +75,7 @@ Paketlenen kataloğu yenilemek için `python -m scripts.prepare_data --catalog-o
 
 ## Testler ve deneyler
 
-Deneyler 100, 1.000, 5.000, 10.000 ve 50.000 düğümlü sentetik graflarda %5, %12 ve %30 başlangıç şarjıyla çalıştırılır. Tohum `317` kullanılır. Çalışma süresi üç tekrarın medyanıdır. Python tepe bellek tahsisi, süre ölçümlerinden ayrı bir çalıştırmada `tracemalloc` ile ölçülür.
+Deneyler 100, 1.000, 5.000, 10.000 ve 50.000 düğümlü sentetik graflarda %5, %12 ve %30 başlangıç şarjıyla çalıştırılır. %5 minimum varış hedefi, deneylerde %2’lik batarya adımı nedeniyle yukarı yuvarlanarak %6 uygulanır. `--arrival-reserve` ile başka bir hedef seçilebilir. Tohum `317` kullanılır. Çalışma süresi üç tekrarın medyanıdır. Python tepe bellek tahsisi, süre ölçümlerinden ayrı bir çalıştırmada `tracemalloc` ile ölçülür.
 
 ```bash
 python -m unittest discover -s tests -v

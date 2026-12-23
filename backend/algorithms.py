@@ -5,6 +5,9 @@ from math import ceil, inf
 from .graph import Edge, Graph, air_km
 
 
+DEFAULT_ARRIVAL_RESERVE = 5
+
+
 def merge_sort(values, key=lambda value: value):
     if len(values) < 2:
         return list(values)
@@ -91,6 +94,7 @@ class Vehicle:
     initial_percent: int = 8
     max_kw: float = 120
     buckets: int = 100
+    minimum_arrival_percent: int = 0
 
     @property
     def unit_kwh(self):
@@ -100,8 +104,15 @@ class Vehicle:
     def initial(self):
         return self.initial_percent * self.buckets // 100
 
+    @property
+    def arrival_reserve(self):
+        return (self.minimum_arrival_percent * self.buckets + 99) // 100
+
     def drain(self, km):
         return ceil(km * self.consumption / 100 / self.unit_kwh - 1e-10)
+
+    def departure_charge(self, edge, goal=None):
+        return self.drain(edge.km) + (self.arrival_reserve if edge.target == goal else 0)
 
     def charge_minutes(self, power):
         return self.unit_kwh * 60 / min(power, self.max_kw)
@@ -128,9 +139,12 @@ class ChargePlan:
         return sum(action.minutes for action in self.actions if action.edge is None)
 
 
-def reachable_edges(edges, vehicle, battery):
-    candidates = merge_sort(edges, key=lambda edge: edge.km)
-    limit = binary_upper_bound(candidates, battery, key=lambda edge: vehicle.drain(edge.km))
+def reachable_edges(edges, vehicle, battery, goal=None):
+    def required(edge):
+        return vehicle.departure_charge(edge, goal)
+
+    candidates = merge_sort(edges, key=lambda edge: (required(edge), edge.km))
+    limit = binary_upper_bound(candidates, battery, key=required)
     return candidates[:limit]
 
 
@@ -174,6 +188,10 @@ def _distances_to_goal(graph, goal):
 
 
 def greedy(graph: Graph, start: int, goal: int, vehicle: Vehicle) -> ChargePlan:
+    reserve = vehicle.arrival_reserve
+    if start == goal:
+        return ChargePlan(vehicle.initial >= reserve, [], 0)
+
     remaining_km = _distances_to_goal(graph, goal)
     vertex, battery = start, vehicle.initial
     actions = []
@@ -182,24 +200,23 @@ def greedy(graph: Graph, start: int, goal: int, vehicle: Vehicle) -> ChargePlan:
         expanded += 1
         power = graph.points[vertex].power_kw
         direct = next((edge for edge in graph.edges[vertex] if edge.target == goal), None)
-        if direct and vehicle.drain(direct.km) <= battery:
+        if direct and vehicle.departure_charge(direct, goal) <= battery:
             edge = direct
         else:
             available = vehicle.buckets if power else battery
             remaining = remaining_km.get(vertex, inf)
-            candidates = [edge for edge in reachable_edges(graph.edges[vertex], vehicle, available)
+            candidates = [edge for edge in reachable_edges(graph.edges[vertex], vehicle, available, goal)
                           if remaining_km.get(edge.target, inf) < remaining]
             if not candidates:
                 return ChargePlan(False, [], expanded)
             edge = min(candidates, key=lambda edge: (remaining_km[edge.target], -graph.points[edge.target].power_kw))
-            needed = vehicle.drain(edge.km)
-            if power:
-                # Buy enough for the chosen leg plus a local estimate of the remaining drive.
-                target_charge = min(vehicle.buckets, needed + vehicle.drain(remaining_km[edge.target]))
-                if battery < needed:
-                    actions.append(Action(vertex, vertex, battery, target_charge,
-                                          (target_charge - battery) * vehicle.charge_minutes(power)))
-                    battery = target_charge
+            if power and battery < vehicle.departure_charge(edge, goal):
+                # Buy enough for the chosen leg, estimated remaining drive, and destination reserve.
+                trip_energy = vehicle.drain(edge.km) + vehicle.drain(remaining_km[edge.target])
+                target_charge = min(vehicle.buckets, trip_energy + reserve)
+                actions.append(Action(vertex, vertex, battery, target_charge,
+                                      (target_charge - battery) * vehicle.charge_minutes(power)))
+                battery = target_charge
         arrival = battery - vehicle.drain(edge.km)
         actions.append(Action(vertex, edge.target, battery, arrival, edge=edge))
         vertex, battery = edge.target, arrival
@@ -208,6 +225,9 @@ def greedy(graph: Graph, start: int, goal: int, vehicle: Vehicle) -> ChargePlan:
 
 def dynamic_programming(graph: Graph, start: int, goal: int, vehicle: Vehicle) -> ChargePlan:
     """Evaluate the minimum-cost recurrence over station and battery states."""
+    reserve = vehicle.arrival_reserve
+    if start == goal:
+        return ChargePlan(vehicle.initial >= reserve, [], 0)
     initial = (start, vehicle.initial)
     costs = {initial: (0.0, 0.0)}
     parent = {}
@@ -240,6 +260,7 @@ def dynamic_programming(graph: Graph, start: int, goal: int, vehicle: Vehicle) -
         if charge_rates[vertex] and battery < vehicle.buckets:
             relax(state, (vertex, battery + 1), minutes + charge_rates[vertex], km, None)
         for edge, drain in drains[vertex]:
-            if drain <= battery:
-                relax(state, (edge.target, battery - drain), minutes, km + edge.km, edge)
+            arrival = battery - drain
+            if arrival >= (reserve if edge.target == goal else 0):
+                relax(state, (edge.target, arrival), minutes, km + edge.km, edge)
     return ChargePlan(False, [], expanded)

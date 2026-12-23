@@ -9,7 +9,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from .algorithms import Vehicle, a_star, dijkstra, dynamic_programming, greedy, reachable_stations
+from .algorithms import DEFAULT_ARRIVAL_RESERVE, Vehicle, a_star, dijkstra, dynamic_programming, greedy, reachable_stations
 from .catalog import Station, province_geometry
 from .network import NetworkStore
 from .sources import ANKARA_BOUNDS, DATA, connect_map_points, fetch_geometry, resolve_point
@@ -26,6 +26,7 @@ class RouteRequest(BaseModel):
     capacity: float = Field(default=60, ge=10, le=200)
     consumption: float = Field(default=20, ge=8, le=50)
     max_kw: float = Field(default=120, ge=3, le=350)
+    minimum_arrival_percent: int = Field(default=DEFAULT_ARRIVAL_RESERVE, ge=0, le=100)
     network_version: str | None = None
 
 
@@ -122,7 +123,8 @@ def plan_on_graph(graph, request):
     if request.start == request.end or request.start not in indexes or request.end not in indexes:
         raise HTTPException(422, 'Başlangıç ve varış için iki farklı konum seçin.')
     start, goal = indexes[request.start], indexes[request.end]
-    vehicle = Vehicle(request.capacity, request.consumption, request.initial_percent, request.max_kw)
+    vehicle = Vehicle(request.capacity, request.consumption, request.initial_percent, request.max_kw,
+                      minimum_arrival_percent=request.minimum_arrival_percent)
     shortest = {}
     for name, algorithm in [('dijkstra', dijkstra), ('astar', a_star)]:
         result, time_ms = elapsed(lambda: algorithm(graph, start, goal))
@@ -135,6 +137,7 @@ def plan_on_graph(graph, request):
     reachable = [{'id': graph.points[vertex].id, 'km': round(km, 2), 'required_percent': energy}
                  for energy, km, vertex in reachable_stations(graph, start, vehicle)]
     return {'plans': plans, 'shortest': shortest, 'reachable': reachable,
+            'minimum_arrival_percent': request.minimum_arrival_percent,
             'range_km': round(vehicle.initial * vehicle.unit_kwh * 100 / vehicle.consumption, 1)}
 
 

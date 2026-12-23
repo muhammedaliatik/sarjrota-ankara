@@ -12,7 +12,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-from backend.algorithms import Vehicle, a_star, dijkstra, dynamic_programming, greedy
+from backend.algorithms import DEFAULT_ARRIVAL_RESERVE, Vehicle, a_star, dijkstra, dynamic_programming, greedy
 from backend.sources import DATA, load_ankara
 
 
@@ -108,13 +108,16 @@ def make_story(report):
     station_count = sum(point.power_kw > 0 for point in graph.points)
     start, goal = (next(index for index, point in enumerate(graph.points) if point.id == id_)
                    for id_ in ('eryaman', 'esenboga'))
-    vehicle = Vehicle()
+    vehicle = Vehicle(minimum_arrival_percent=DEFAULT_ARRIVAL_RESERVE)
     rows = [row for row in report['rows'] if row['initial_percent'] == 5]
     base_sample = []
     for label, algorithm in [('Açgözlü', greedy), ('Dinamik Programlama', dynamic_programming)]:
         solution = algorithm(graph, start, goal, vehicle)
-        base_sample.append([label, f'{tr(sum(a.edge.km for a in solution.actions if a.edge))} km',
-                            f'{tr(solution.charge_minutes)} dk', f'%{solution.actions[-1].battery_after}'])
+        if solution.possible:
+            base_sample.append([label, f'{tr(sum(a.edge.km for a in solution.actions if a.edge))} km',
+                                f'{tr(solution.charge_minutes)} dk', f'%{solution.actions[-1].battery_after}'])
+        else:
+            base_sample.append([label, 'Plan bulunamadı', '—', '—'])
     road_a, road_d = a_star(graph, start, goal), dijkstra(graph, start, goal)
     story = title('PROJE RAPORU · GAZİ ÜNİVERSİTESİ', 'ŞarjRota', 'Ankara’da kısıtlı bataryayla elektrikli araç şarj planlama')
     story += [paragraph('Problem ve amaç', 'h2'),
@@ -125,7 +128,7 @@ def make_story(report):
               paragraph('Uygulama akışı', 'h2'),
               paragraph('React arayüzü konum, başlangıç şarjı, batarya, tüketim ve araç şarj gücünü FastAPI’ye gönderir. Python katmanı yol ve şarj algoritmalarını aynı graf üzerinde çalıştırır. Arayüz rotayı, şarj adımlarını ve varış yüzdesini gösterir. Performans ekranı önceden ölçülen deneyleri yükler ve CSV dışa aktarır.'),
               paragraph('Ankara örneği', 'h2'),
-              paragraph('Eryaman 5. Etap → Esenboğa Havalimanı. Başlangıç %8, batarya 60 kWh, tüketim 20 kWh/100 km, araç şarj üst sınırı 120 kW.'),
+              paragraph(f'Eryaman 5. Etap → Esenboğa Havalimanı. Başlangıç %8, minimum varış %{vehicle.minimum_arrival_percent}, batarya 60 kWh, tüketim 20 kWh/100 km, araç şarj üst sınırı 120 kW.'),
               table([['Şarj yöntemi', 'Yol', 'Şarj süresi', 'Varış bataryası'], *base_sample], [.40, .20, .20, .20]),
               Spacer(1, 6), paragraph(f'Batarya kısıtsız yol mesafesi {tr(road_d.km)} km. Dijkstra {road_d.expanded}, A* {road_a.expanded} düğüm inceledi.', 'small'),
               PageBreak()]
@@ -135,11 +138,11 @@ def make_story(report):
               paragraph('Merge Sort ve Binary Search', 'h2'),
               paragraph('Erişim hesabı, başlangıçtan her istasyona gereken en düşük ayrık enerji etiketini bulur. Merge Sort etiketleri gereken enerjiye göre birleştirerek sıralar. Binary Search batarya eşiğini aşan ilk sırayı bularak erişilebilir ön eki döndürür. Arayüz bu ön eki yol mesafesine göre sunar. Açgözlü adımda ayrıca komşu kenarlar üzerinde aynı sıralama ve eşik araması kullanılır.'),
               paragraph('Açgözlü durak seçimi', 'h2'),
-              paragraph('Ters graf üzerinde varışa kalan en kısa mesafeler hesaplanır. Her adımda batarya kapasitesiyle erişilebilen ve hedefe ilerleme sağlayan komşular arasından kalan mesafesi en küçük olan seçilir. Kullanılabilir enerji yetersizse, mevcut istasyonda seçilen kenar ve kalan yolun tahminî enerjisi için şarj alınır. Hedef mesafesi her adımda azalır. Gelecekteki şarj gücü ve alternatif duraklar birlikte optimize edilmediği için yöntem daha pahalı bir plan üretebilir veya çıkmaza girebilir.'),
+              paragraph('Ters graf üzerinde varışa kalan en kısa mesafeler hesaplanır. Batarya kapasitesiyle erişilebilen komşular arasından hedefe en çok yaklaştıran seçilir. Enerji yetersizse mevcut istasyonda, sonraki kenar, kalan yolun tahminî tüketimi ve varış rezervi için şarj alınır. Varışa giren kenar için rezervin korunması zorunludur. Gelecekteki şarj gücü ve alternatif duraklar birlikte optimize edilmediği için yöntem daha pahalı bir plan üretebilir veya çıkmaza girebilir.'),
               paragraph('Dinamik Programlama', 'h2'),
               paragraph('C(v,b), v düğümüne b batarya dilimiyle ulaşmak için gereken en düşük toplam şarj süresidir. Başlangıç durumunun maliyeti sıfırdır. İstasyonda bir dilim şarj eklenebilir. Yol kenarı enerjisi yeterliyse hedef düğüme geçilir. Yolun şarj maliyeti sıfırdır.'),
               paragraph('C(v,b+1) ← min(C(v,b+1), C(v,b) + 60·ΔE / min(Paraç,Pistasyon))<br/>C(w,b−q) ← min(C(w,b−q), C(v,b))', 'formula'),
-              paragraph('Burada ΔE bir dilimin kWh karşılığı, q ise yukarı yuvarlanmış kenar tüketimidir. Başlangıç enerjisi aşağı yuvarlanır. Öncelik kuyruğu negatif olmayan maliyetlerle durum etiketlerini işler. İlk kesinleşen varış durumu en düşük şarj süresini verir. Önceki durumlar izlenerek duraklar ve alınan enerji çıkarılır.'),
+              paragraph('Burada ΔE bir dilimin kWh karşılığı, q ise yukarı yuvarlanmış kenar tüketimidir. Başlangıç enerjisi aşağı, varış rezervi yukarı yuvarlanır. Varışa geçiş için b−q en az rezerv kadar olmalıdır. Öncelik kuyruğu durumları artan maliyetle işler. İlk kesinleşen geçerli varış en düşük şarj süresini verir. Önceki durumlar izlenerek duraklar ve alınan enerji çıkarılır.'),
               paragraph('Model sabit tüketim ve sabit şarj gücü kullanır. Batarya adımı arayüzde %1, ölçek deneylerinde %2’dir. Eğim, trafik, şarj eğrisi, soket uyumu ve doluluk hesaba katılmaz.', 'small'), PageBreak()]
     story += title('DEĞERLENDİRME', 'Karmaşıklık ve deney', 'Zaman ve bellek ölçümleri algoritmaların kendi çalışmasını kapsar.')
     story += [paragraph('V düğüm, E yönlü kenar, B batarya düzeyi, k sıralanan aday ve L açgözlü adım sayısıdır. Kuyruk için standart Python heapq kullanılır. Yığın, güncellenen etiketlerin eski girişlerini genişletme sırasında ayıklar.', 'small'),
@@ -149,7 +152,7 @@ def make_story(report):
                      ['Açgözlü, azami çıkış derecesi d', 'O((V + E) log(V + E) + L·d log d)', 'O(V + E + d)'],
                      ['DP, ayrık durum uzayı', 'O(B(V + E) log(B(V + E)))', 'O(B(V + E))']], [.36, .40, .24]),
               paragraph('Deney koşulları', 'h2'),
-              paragraph(f"Tohum {report['seed']}. Boyutlar 100, 1.000, 5.000, 10.000 ve 50.000. Başlangıç şarjları %5, %12 ve %30. 12 ara katmanlı yönlü koridorun düğümleri ve güçleri tohumla üretilir. Süre {report['repetitions']} ayrı zamanlı tekrarın medyanıdır. Bellek başka bir tekrarda tracemalloc ile ölçülür. Graf üretimi, HTTP, harita ve tarayıcı ölçümün dışındadır. Ortam {report['system']}, Python {report['python']}, tarih {report['date']}."),
+              paragraph(f"Tohum {report['seed']}. Boyutlar 100, 1.000, 5.000, 10.000 ve 50.000. Başlangıç şarjları %5, %12 ve %30. Varış hedefi %{report['minimum_arrival_percent']}, %2 batarya adımında uygulanan eşik %{report['effective_arrival_percent']}. 12 ara katmanlı yönlü graf kullanılır. Süre {report['repetitions']} tekrarın medyanıdır. Bellek ayrı bir tekrarda tracemalloc ile ölçülür. Graf üretimi ve arayüz ölçüm dışındadır. Ortam {report['system']}, Python {report['python']}, tarih {report['date']}."),
               paragraph('%5 örneğinde çözüm kalitesi', 'h2'),
               table([['Düğüm', 'Açgözlü (dk)', 'DP (dk)', 'Fark (dk)', 'Fark (%)'],
                      *[[tr(row['nodes'], 0), tr(row['greedy']['charge_minutes']), tr(row['dp']['charge_minutes']),

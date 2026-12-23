@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { ArrowDownUp, ArrowRight, ArrowUpRight, BarChart3, BatteryCharging, BookOpen, ChevronDown,
-  Clock3, Compass, Gauge, LoaderCircle, Navigation, PlugZap, RefreshCw, Route, Zap } from 'lucide-react';
+  Clock3, Compass, Gauge, LoaderCircle, Navigation, PlugZap, RefreshCw, Route, ShieldCheck, Zap } from 'lucide-react';
 import RouteMap from './map.jsx';
 import PlaceDialog, { customPoint, PlaceField } from './places.jsx';
 import Analysis from './performance.jsx';
@@ -11,7 +11,7 @@ import StationExplorer from './stations.jsx';
 import openingCar from './assets/opening-electric-car.webp';
 import './styles.css';
 
-const initial = { start: 'eryaman', end: 'esenboga', initial_percent: 8, capacity: 60, consumption: 20, max_kw: 120 };
+const initial = { start: 'eryaman', end: 'esenboga', initial_percent: 8, capacity: 60, consumption: 20, max_kw: 120, minimum_arrival_percent: 5 };
 const empty = [];
 const algorithmNames = { dp: 'Dinamik Programlama', greedy: 'Açgözlü' };
 const sourceLabels = { live: 'Canlı Open Charge Map', cached: 'Son API verisi', bundled: 'Yerel veri' };
@@ -149,10 +149,11 @@ function App() {
     }
     window.addEventListener('hashchange', onHash);
     api('/api/network').then(async data => {
+      const defaults = { ...initial, ...data.defaults };
       setNetwork(data);
-      setForm(data.defaults);
-      await calculate(data.defaults, data);
-      if (data.live.refresh_needed) await refreshStations(data, data.defaults);
+      setForm(defaults);
+      await calculate(defaults, data);
+      if (data.live.refresh_needed) await refreshStations(data, defaults);
     }).catch(() => { setError('Uygulama servisine ulaşılamadı. Sayfayı yenileyerek tekrar deneyin.'); setBusy(false); });
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
@@ -238,6 +239,12 @@ function App() {
                   <input id="battery" type="range" min="0" max="100" style={{ '--percent': `${form.initial_percent}%` }} value={form.initial_percent} onChange={event => change('initial_percent', +event.target.value)} />
                   <div className="range-labels"><span>%0</span><span>%50</span><span>%100</span></div>
                 </div>
+                <div className="arrival-control">
+                  <div><label htmlFor="arrival-reserve"><ShieldCheck size={17} /> Minimum varış şarjı</label>
+                    <small id="arrival-reserve-help">Varışta bırakmak istediğin batarya yüzdesi.</small></div>
+                  <span className="arrival-control-value"><span aria-hidden="true">%</span><input id="arrival-reserve" type="number" min="0" max="100" step="1" required
+                    aria-describedby="arrival-reserve-help" value={form.minimum_arrival_percent} onChange={event => change('minimum_arrival_percent', event.target.value === '' ? '' : +event.target.value)} /></span>
+                </div>
                 <div className="vehicle-row">
                   <NumberField label="Batarya" unit="kWh" value={form.capacity} min={10} max={200} change={value => change('capacity', value)} />
                   <NumberField label="Tüketim" unit="kWh/100 km" value={form.consumption} min={8} max={50} change={value => change('consumption', value)} />
@@ -268,11 +275,11 @@ function App() {
                 <Metric icon={Route} label="Toplam mesafe" value={fmt(current.km)} unit="km" />
                 <Metric icon={Clock3} label="Tahmini şarj süresi" value={formatDuration(current.charge_minutes)} accent />
                 <Metric icon={PlugZap} label="Şarj durağı" value={current.stops} unit="durak" />
-                <Metric icon={BatteryCharging} label="Varış şarjı" value={`%${current.arrival_percent}`} />
+                <Metric icon={BatteryCharging} label="Varış şarjı" value={`%${current.arrival_percent}`} note={`Hedef en az %${result.minimum_arrival_percent ?? last.minimum_arrival_percent}`} />
               </div>
               <Itinerary plan={current} points={points} formatNumber={fmt} />
             </div>}
-            {current && !current.possible && <div className="card empty-state" role="status"><strong>Bu ayarlarla şarj planı bulunamadı.</strong><p>Başlangıç şarjını artırabilir veya diğer algoritmayı seçebilirsin.</p></div>}
+            {current && !current.possible && <div className="card empty-state" role="status"><strong>Bu ayarlarla şarj planı bulunamadı.</strong><p>En az %{result.minimum_arrival_percent ?? last.minimum_arrival_percent} varış şarjı hedefleniyor. Başlangıç şarjını artırabilir, varış hedefini düşürebilir veya diğer algoritmayı seçebilirsin.</p></div>}
             {result && <Comparison result={result} points={points} />}
           </section>
           <PlaceDialog target={placeTarget} points={placeOptions} selected={placeTarget === 'start' ? form.start : form.end}
@@ -291,8 +298,8 @@ function NumberField({ label, unit, value, min, max, change }) {
   return <label className="number-field"><span>{label}</span><span><input type="number" min={min} max={max} step="0.1" required value={value} onChange={event => change(event.target.value === '' ? '' : +event.target.value)} /><small>{unit}</small></span></label>;
 }
 
-function Metric({ icon: Icon, label, value, unit, accent }) {
-  return <div className={`card metric ${accent ? 'metric-accent' : ''}`}><span className="square-icon"><Icon size={18} /></span><div><span>{label}</span><strong>{value} <small>{unit}</small></strong></div></div>;
+function Metric({ icon: Icon, label, value, unit, accent, note }) {
+  return <div className={`card metric ${accent ? 'metric-accent' : ''}`}><span className="square-icon"><Icon size={18} /></span><div><span>{label}</span><strong>{value} <small>{unit}</small></strong>{note && <small className="metric-note">{note}</small>}</div></div>;
 }
 
 function Comparison({ result, points }) {
